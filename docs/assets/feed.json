@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T07:59:04+00:00",
+  "updated": "2026-11-28T17:38:12+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -198,24 +198,58 @@
       "kind": "Independent blog"
     }
   ],
-  "failures": [
-    "littlewarstv",
-    "sonicsledgehammer",
-    "marksgameroom"
-  ],
+  "failures": [],
   "items": [
+    {
+      "id": "https://lecoqfou.blogspot.com/2026/11/all-is-lost-save-honour.html",
+      "url": "https://lecoqfou.blogspot.com/2026/11/all-is-lost-save-honour.html",
+      "title": "All is Lost, Save Honour",
+      "source": "lecoqfou",
+      "summary": "A hobby bench update covering Renaissance from Le Coq Fou. Filed under 16th Century, Review. Topics include small scale, scenario design, italian wars.",
+      "date": "2026-11-28T16:42:44.127000+00:00",
+      "periods": [
+        "Renaissance"
+      ],
+      "type": "Painting & modeling",
+      "interests": [
+        "Small scale",
+        "Scenario design",
+        "Italian Wars"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxXHObJEoIWxBELQ3jxvi0KEPrn9UUa8XdIaur9EjdaC4-bYWLJmTTdJdfaiETqCEcsJ647_V1cZsJVsJN1LafVnDq_Z6tPiQpzV3dsMH2ek8HSRep2DCA5Cw1B0u8PzMdu6qnDUbKCiv-08wmXIsW1RWN6XFKQjkdQjysLM8qIlYQfodqKi5Iy2FMYOZ1/s320/helion1001109.jpg.pagespeed.ce.YaIIcdnGja.jpg",
+      "featured": false,
+      "discovered": "2026-11-28T17:38:12+00:00"
+    },
+    {
+      "id": "https://wargamingmiscellany.blogspot.com/2026/11/nugget-386_01446905199.html",
+      "url": "https://wargamingmiscellany.blogspot.com/2026/11/nugget-386_01446905199.html",
+      "title": "Nugget 386",
+      "source": "misc",
+      "summary": "A hobby journal entry from Wargaming Miscellany. Filed under The Nugget, Wargame Developments, Wargames publications.",
+      "date": "2026-11-28T10:11:00+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjq-_rb-ZlN9qtlFuJFUmcPzCzbLA9TQP9ihWGqxWS0QPGihWuYepnrFb7kyLHWUXsztEoJ5xDRdpxe_Ih98J0AZNRtXvHsZIjALMjbB7vypVmlQMBgQT5JAZzvscXxH803-7NCYo5qYAcPatK5TrOvJW7vGe0DZ35-VYzBx2fGSEtsSzzLGgXlrp-jTRs/s400/Nug386.jpg",
+      "featured": false,
+      "discovered": "2026-11-28T17:38:12+00:00"
+    },
     {
       "id": "https://lecoqfou.blogspot.com/2026/11/teeny-tiny-ravenna.html",
       "url": "https://lecoqfou.blogspot.com/2026/11/teeny-tiny-ravenna.html",
       "title": "Teeny Tiny Ravenna",
       "source": "lecoqfou",
-      "summary": "A tabletop game report from Le Coq Fou.",
+      "summary": "A tabletop game report from Le Coq Fou. Filed under 16th Century, 6mm, Battle Axe. Topics include small scale.",
       "date": "2026-11-27T23:11:27.999000+00:00",
       "periods": [
         "Mixed & general"
       ],
       "type": "Battle report",
-      "interests": [],
+      "interests": [
+        "Small scale"
+      ],
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHWn3gn-qB2TyPp46jszx9SYaRILXXDsVTcQIK4Vqbf_KV-jnezUjnjz20IXXYBMYtbBZzeXNesHdJ9XrAs7qYZHaVw4nMbDBedKCWdzz9dzNi493syixpXrsFZToEv1SdrdZQ_1d7WVanWEONXk2KkWGMYC89A4bn0mi5KwFREwpSlk_gXWEgWFqEJYSx/s320/1000090505.jpg",
       "featured": false,
       "discovered": "2026-11-28T07:59:04+00:00"
@@ -296,13 +330,14 @@
       "url": "https://lecoqfou.blogspot.com/2026/11/teeny-tiny-garigliano-aar.html",
       "title": "Teeny Tiny Garigliano (an AAR)",
       "source": "lecoqfou",
-      "summary": "A tabletop game report from Le Coq Fou. Topics include scenario design, fast play.",
+      "summary": "A tabletop game report from Le Coq Fou. Filed under 16th Century, 6mm, Battle Axe. Topics include small scale, scenario design, fast play.",
       "date": "2026-11-26T18:48:21.608000+00:00",
       "periods": [
         "Mixed & general"
       ],
       "type": "Battle report",
       "interests": [
+        "Small scale",
         "Scenario design",
         "Fast play"
       ],
@@ -379,22 +414,6 @@
       "discovered": "2026-11-25T19:23:38+00:00"
     },
     {
-      "id": "https://wargamingmiscellany.blogspot.com/2026/11/nugget-386.html",
-      "url": "https://wargamingmiscellany.blogspot.com/2026/11/nugget-386.html",
-      "title": "Nugget 386",
-      "source": "misc",
-      "summary": "A hobby journal entry from Wargaming Miscellany. Filed under The Nugget, Wargame Developments, Wargames publications.",
-      "date": "2026-11-25T09:53:00+00:00",
-      "periods": [
-        "Mixed & general"
-      ],
-      "type": "Hobby journal",
-      "interests": [],
-      "image": "",
-      "featured": false,
-      "discovered": "2026-11-25T19:23:38+00:00"
-    },
-    {
       "id": "https://battlefieldswarriors.blogspot.com/2026/11/update.html",
       "url": "https://battlefieldswarriors.blogspot.com/2026/11/update.html",
       "title": "Update",
@@ -467,12 +486,12 @@
       "url": "https://lecoqfou.blogspot.com/2026/11/more-teeny-tiny-italian-wars.html",
       "title": "More Teeny Tiny Italian Wars",
       "source": "lecoqfou",
-      "summary": "A hobby bench update covering Renaissance from Le Coq Fou. Topics include small scale, italian wars.",
+      "summary": "A tabletop game report covering Renaissance from Le Coq Fou. Filed under 16th Century, 6mm, Battle Axe. Topics include small scale, italian wars.",
       "date": "2026-11-24T02:43:06.911000+00:00",
       "periods": [
         "Renaissance"
       ],
-      "type": "Painting & modeling",
+      "type": "Battle report",
       "interests": [
         "Small scale",
         "Italian Wars"
@@ -1154,13 +1173,15 @@
       "url": "https://lecoqfou.blogspot.com/2026/11/condottiere.html",
       "title": "Condottiere",
       "source": "lecoqfou",
-      "summary": "A hobby journal entry covering Renaissance from Le Coq Fou.",
+      "summary": "A hobby journal entry covering Medieval from Le Coq Fou. Filed under 10mm, 15mm, Medieval. Topics include small scale.",
       "date": "2026-11-15T00:34:30.339000+00:00",
       "periods": [
-        "Renaissance"
+        "Medieval"
       ],
       "type": "Hobby journal",
-      "interests": [],
+      "interests": [
+        "Small scale"
+      ],
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP6lAuCC8vrD2eh9rI2fCDVL0v7qg9qwvJ2eQua-4hzaDbZ3Nc3DOf239x6b_b0n-WiYg-ss7eBLbwtyZzXVy5qVMWCO_hL1PxgVvWFlVlVqlXw2I0s88sr7KUExNPEZTyBkqoV7GsexaPyI8tJx98suh_aHl1Jh3jpASyA_RyIUQOJv7jPPx_sJEMwKOg/s320/Peter_Paul_Ruben's_copy_of_the_lost_Battle_of_Anghiari.jpg",
       "featured": false,
       "discovered": "2026-11-20T15:06:15+00:00"
@@ -1170,13 +1191,15 @@
       "url": "https://lecoqfou.blogspot.com/2026/11/ww2-ish-company-level-rules.html",
       "title": "\"WW2-ish\" Company Level Rules",
       "source": "lecoqfou",
-      "summary": "A post on tabletop scenarios or rules covering World War II from Le Coq Fou.",
+      "summary": "A post on tabletop scenarios or rules covering World War II from Le Coq Fou. Filed under 10mm, Company Commander, Musings. Topics include small scale.",
       "date": "2026-11-14T22:53:02.577000+00:00",
       "periods": [
         "World War II"
       ],
       "type": "Scenario & rules",
-      "interests": [],
+      "interests": [
+        "Small scale"
+      ],
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidOMOFBu7q8pbh8pWx5v-l8KSS8Oh8auNjI29Gt62kdxUg4Xj0z5hS7jq04ORnbwkl49AyM7l5Ii4oLg6FgHpDqK6-4FxOIBTQdRzwpKqFkTNu2bc2hY-TpkDo3j2U5IZMxhk0aMcckBNodX2rv_3WcmCPbdcSz66QN3hx8buZ6XNuReHkpKSANJbRssyN/s1600/1000089194.jpg",
       "featured": false,
       "discovered": "2026-11-20T15:06:15+00:00"
@@ -5204,7 +5227,7 @@
       "url": "https://lecoqfou.blogspot.com/2026/08/tiny-italian-wars.html",
       "title": "Tiny Italian Wars",
       "source": "lecoqfou",
-      "summary": "A hobby bench update covering Renaissance from Le Coq Fou. Filed under 16th Century, 6mm. Topics include small scale, italian wars, fast play.",
+      "summary": "A hobby bench update covering Renaissance from Le Coq Fou. Filed under 16th Century, 6mm, Battle Axe. Topics include small scale, italian wars, fast play.",
       "date": "2026-08-22T22:47:34.432000+00:00",
       "periods": [
         "Renaissance"
@@ -6334,7 +6357,7 @@
       "url": "https://lecoqfou.blogspot.com/2026/07/historicon-2026.html",
       "title": "Historicon 2026",
       "source": "lecoqfou",
-      "summary": "A hobby news update covering 18th Century from Le Coq Fou. Filed under 18th Century, 6mm, Conventions. Topics include small scale.",
+      "summary": "A hobby news update covering 18th Century from Le Coq Fou. Filed under 18th Century, 6mm, Battle Axe. Topics include small scale.",
       "date": "2026-07-17T04:29:13.940000+00:00",
       "periods": [
         "18th Century"
@@ -7383,7 +7406,7 @@
       "url": "https://lecoqfou.blogspot.com/2026/06/its-been-while-and-getting-old.html",
       "title": "It's been a while and getting old...",
       "source": "lecoqfou",
-      "summary": "A hobby bench update from Le Coq Fou. Filed under 6mm, Miscellaneous. Topics include small scale.",
+      "summary": "A hobby bench update from Le Coq Fou. Filed under 6mm, Miscellaneous, Musings. Topics include small scale.",
       "date": "2026-06-03T02:47:34.883000+00:00",
       "periods": [
         "Mixed & general"
@@ -7743,7 +7766,7 @@
       "url": "https://lecoqfou.blogspot.com/2026/05/15mm-afghanistan-comparison.html",
       "title": "15mm Afghanistan Comparison and Opinions",
       "source": "lecoqfou",
-      "summary": "A hobby bench update covering World War II from Le Coq Fou. Filed under 15mm, Krapistan.",
+      "summary": "A hobby bench update covering World War II from Le Coq Fou. Filed under 15mm, Krapistan, Review.",
       "date": "2026-05-10T01:26:00+00:00",
       "periods": [
         "World War II"
@@ -7993,7 +8016,7 @@
       "url": "https://lecoqfou.blogspot.com/2026/04/thoughts-on-wargaming-korean-war.html",
       "title": "Thoughts on wargaming the Korean War...",
       "source": "lecoqfou",
-      "summary": "A hobby bench update covering World War II and Modern from Le Coq Fou. Filed under 10mm, Company Commander, Post-WW2. Topics include small scale.",
+      "summary": "A hobby bench update covering World War II and Modern from Le Coq Fou. Filed under 10mm, Company Commander, Musings. Topics include small scale.",
       "date": "2026-04-22T16:59:00+00:00",
       "periods": [
         "World War II",
