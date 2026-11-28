@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T17:38:12+00:00",
+  "updated": "2026-11-28T23:44:18+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -198,8 +198,44 @@
       "kind": "Independent blog"
     }
   ],
-  "failures": [],
+  "failures": [
+    "warlord-community"
+  ],
   "items": [
+    {
+      "id": "https://sgtsteiner.blogspot.com/2026/11/ulster-wargames-society-post-borodino.html",
+      "url": "https://sgtsteiner.blogspot.com/2026/11/ulster-wargames-society-post-borodino.html",
+      "title": "Ulster Wargames Society - A post Borodino game with Black Powder",
+      "source": "sgtsteiner",
+      "summary": "A tabletop game report covering Napoleonic from Sgt Steiner's Wargaming Blog. Filed under Black Powder, Miniatures, Napoleonic. Topics include scenario design.",
+      "date": "2026-11-28T23:30:16+00:00",
+      "periods": [
+        "Napoleonic"
+      ],
+      "type": "Battle report",
+      "interests": [
+        "Scenario design"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipNQecC4c1dyF_1m-8Gvn4z2IlO16ocqbIl8RnHZATOLdap2oEz1DYNmt6XJ8kC68CrjH7asoNoLpVNruBcV73eL_yWt1VfYQw4uc5ToxgOOEzNdIWnM_qTRN9t3w6OECIdLlX7tiaOaBNjBvG3VqKAaCpADMpHS7BhCyt1Z28pMT8yNDnFtwv/w400-h386/1094983_144642132409569_886581874_n.jpg",
+      "featured": false,
+      "discovered": "2026-11-28T23:44:18+00:00"
+    },
+    {
+      "id": "https://dusttears.blogspot.com/2026/11/wyre-forest-big-club-game-pacific.html",
+      "url": "https://dusttears.blogspot.com/2026/11/wyre-forest-big-club-game-pacific.html",
+      "title": "Wyre Forest - Big club game - Pacific Island hopping.",
+      "source": "dusttears",
+      "summary": "A tabletop game report covering World War II from Dust, Tears & Dice. Filed under AAR's, Bolt Action Rules, Far East.",
+      "date": "2026-11-28T19:28:16.221000+00:00",
+      "periods": [
+        "World War II"
+      ],
+      "type": "Battle report",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbjyejQyoNis45NM6MJTuBt9sSiITNLnGcfJfuTmbv82yszYYkAPw3v7PN0NOihJ750fz9uITVSo3kNNJlVt65jcHOdZdijGR9IAXyK8BcH0DjEFT_diaNfnE0qMxgB2w89_ZZvKx8EfdjsWElF60WTmkl1KDEMbi9iEEc8AiVUA82ahWXSzKbuKtNBA/w400-h300/IMG_6031.jpeg",
+      "featured": false,
+      "discovered": "2026-11-28T23:44:18+00:00"
+    },
     {
       "id": "https://lecoqfou.blogspot.com/2026/11/all-is-lost-save-honour.html",
       "url": "https://lecoqfou.blogspot.com/2026/11/all-is-lost-save-honour.html",
