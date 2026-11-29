@@ -1,6 +1,23 @@
 {
-  "updated": "2026-11-28T14:44:53Z",
+  "updated": "2026-11-29T13:53:44Z",
   "items": [
+    {
+      "url": "https://www.wfgamers.org.uk/after-action-reports/a-normandy-scenario-using-chain-of-command",
+      "title": "A Normandy Scenario using Chain of Command",
+      "source": "Wyre Forest Gamers",
+      "date": "2023-09-17",
+      "summary": "An account of an umpired four-player Normandy game played on 17 September 2023, with British infantry and armour facing German defenders around a churchyard. The report examines shared command dice, patrol-phase deployment, terrain and force morale, offering ideas for multiplayer scenario design.",
+      "periods": [
+        "WWII"
+      ],
+      "type": "battle report",
+      "interests": [
+        "scenarios",
+        "battle reports",
+        "rules"
+      ],
+      "discoveredAt": "2026-11-29T13:53:44Z"
+    },
     {
       "url": "https://wargamerabbit.wordpress.com/2021/01/17/fow-coles-charge-1944/",
       "title": "FOW Cole’s Charge 1944",
@@ -653,31 +670,6 @@
         "Army lists"
       ],
       "discoveredAt": "2026-11-20T18:57:45Z"
-    },
-    {
-      "title": "The Battle of Monocacy After Action Report – Unioncon 2026!",
-      "source": "BoneSpoon Miniatures",
-      "url": "https://bonespoonminis.io/the-battle-of-monocacy-after-action-report-unioncon-2026/",
-      "date": "2026-10-21",
-      "summary": "For a Monocacy convention game, the host shapes hills with foam under a mat and lays the rivers and roads on top. The Union gets freedom to redeploy, and the players’ decision to defend forward turns the two bridges into the focus of the game.",
-      "periods": [
-        "American Civil War"
-      ],
-      "type": "Battle report",
-      "interests": [
-        "Monocacy",
-        "Terrain",
-        "Scenario design"
-      ],
-      "image": "https://bonespoonminis.io/wp-content/uploads/2026/10/PXL_20261011_162346666-1024x768.jpg",
-      "imageRights": {
-        "credit": "BoneSpoon Miniatures",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "alt": "Miniature armies on the Monocacy convention table.",
-        "preserveFrame": true
-      },
-      "discoveredAt": "2026-11-20T18:57:45Z"
     }
   ],
   "discoveryHistory": {
@@ -719,6 +711,7 @@
     "https://lecoqfou.blogspot.com/2026/11/condottiere.html": "2026-11-20T14:26:10Z",
     "https://dusttears.blogspot.com/2026/11/operation-martlet-big-bolt-action.html": "2026-11-20T14:26:10Z",
     "https://soloslowwargaming.blogspot.com/2026/10/teeny-tiny-ww2.html": "2026-11-20T18:57:45Z",
-    "https://www.jemimafawr.co.uk/2026/10/14/the-battle-of-wittenberg-2nd-october-1760-the-scenario/": "2026-11-20T18:57:45Z"
+    "https://www.jemimafawr.co.uk/2026/10/14/the-battle-of-wittenberg-2nd-october-1760-the-scenario/": "2026-11-20T18:57:45Z",
+    "https://bonespoonminis.io/the-battle-of-monocacy-after-action-report-unioncon-2026/": "2026-11-20T18:57:45Z"
   }
 }
