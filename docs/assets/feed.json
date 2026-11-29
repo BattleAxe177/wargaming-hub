@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T23:44:18+00:00",
+  "updated": "2026-11-29T07:39:15+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -198,10 +198,26 @@
       "kind": "Independent blog"
     }
   ],
-  "failures": [
-    "warlord-community"
-  ],
+  "failures": [],
   "items": [
+    {
+      "id": "https://gridbasedwargaming.blogspot.com/2026/11/remote-game-battle-of-orongis-212-bc.html",
+      "url": "https://gridbasedwargaming.blogspot.com/2026/11/remote-game-battle-of-orongis-212-bc.html",
+      "title": "Remote Game - Battle of Orongis (212 BC)",
+      "source": "grid",
+      "summary": "A tabletop game report covering Ancients from Grid Based Wargaming. Filed under Ancients, Battle Report, Remote Wargaming. Topics include army lists.",
+      "date": "2026-11-29T00:53:21.734000+00:00",
+      "periods": [
+        "Ancients"
+      ],
+      "type": "Battle report",
+      "interests": [
+        "Army lists"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiq3ORiIwop34kYzTkdP8GXFyZpASic7JSHQxEAERjaKRLn-hUZfpCWyjOzrlFMjEb0IXG1OgihJJiMOzBv-UZzNNvGjxGG-wdDxy987mrQR-2VGUqQd6yqK52c6c0YLNl1KIaIaod7zLQPNOzXy5nlA2IvV8xCImcZCYFg-Fi9Op3poobTm8pw3UZmuqe/w400-h300/fvtLFT07tvA50dGa.png",
+      "featured": false,
+      "discovered": "2026-11-29T07:39:15+00:00"
+    },
     {
       "id": "https://sgtsteiner.blogspot.com/2026/11/ulster-wargames-society-post-borodino.html",
       "url": "https://sgtsteiner.blogspot.com/2026/11/ulster-wargames-society-post-borodino.html",
