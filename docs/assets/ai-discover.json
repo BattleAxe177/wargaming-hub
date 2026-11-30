@@ -1,6 +1,25 @@
 {
-  "updated": "2026-11-29T13:53:44Z",
+  "updated": "2026-11-30T13:16:17Z",
   "items": [
+    {
+      "url": "https://www.collegeofkings.com/final-thoughts-on-the-battle-of-pavia/",
+      "title": "Final thoughts about the Battle of Pavia.",
+      "source": "College of Kings",
+      "date": "2025-08-03",
+      "summary": "The organizer of five Pavia refights at Historicon 2025 explains how terrain, worsening mud and cavalry fatigue influenced the results. He contrasts accelerated convention deployment with a more historically paced club scenario and discusses the scratch-built park walls and Castello Mirabello. A useful retrospective for designing balanced Italian Wars scenarios.",
+      "periods": [
+        "Italian Wars",
+        "Renaissance"
+      ],
+      "type": "scenario design",
+      "interests": [
+        "scenarios",
+        "terrain",
+        "battle reports",
+        "rules"
+      ],
+      "discoveredAt": "2026-11-30T13:16:17Z"
+    },
     {
       "url": "https://www.wfgamers.org.uk/after-action-reports/a-normandy-scenario-using-chain-of-command",
       "title": "A Normandy Scenario using Chain of Command",
@@ -654,22 +673,6 @@
         "Scenario design"
       ],
       "discoveredAt": "2026-11-20T18:57:45Z"
-    },
-    {
-      "title": "Scourge of Princes: Army Builder",
-      "source": "Vexillia",
-      "url": "https://blog.vexillia.me.uk/2026/11/scourge-of-princes-army-builder.html",
-      "date": "2026-11-06",
-      "summary": "Vexillia built basic and advanced army-list spreadsheets for Scourge of Princes. The sheets check artillery and formation limits as you build a force, making it easier to compare two plausible Italian Wars armies before setting up a game.",
-      "periods": [
-        "Renaissance"
-      ],
-      "type": "Scenario & rules",
-      "interests": [
-        "Italian Wars",
-        "Army lists"
-      ],
-      "discoveredAt": "2026-11-20T18:57:45Z"
     }
   ],
   "discoveryHistory": {
@@ -712,6 +715,7 @@
     "https://dusttears.blogspot.com/2026/11/operation-martlet-big-bolt-action.html": "2026-11-20T14:26:10Z",
     "https://soloslowwargaming.blogspot.com/2026/10/teeny-tiny-ww2.html": "2026-11-20T18:57:45Z",
     "https://www.jemimafawr.co.uk/2026/10/14/the-battle-of-wittenberg-2nd-october-1760-the-scenario/": "2026-11-20T18:57:45Z",
-    "https://bonespoonminis.io/the-battle-of-monocacy-after-action-report-unioncon-2026/": "2026-11-20T18:57:45Z"
+    "https://bonespoonminis.io/the-battle-of-monocacy-after-action-report-unioncon-2026/": "2026-11-20T18:57:45Z",
+    "https://blog.vexillia.me.uk/2026/11/scourge-of-princes-army-builder.html": "2026-11-20T18:57:45Z"
   }
 }
