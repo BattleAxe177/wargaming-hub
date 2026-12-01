@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T13:56:10+00:00",
+  "updated": "2026-12-01T05:52:45+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -198,8 +198,60 @@
       "kind": "Independent blog"
     }
   ],
-  "failures": [],
+  "failures": [
+    "terrainnews"
+  ],
   "items": [
+    {
+      "id": "https://palousewargamingjournal.blogspot.com/2026/11/wss-french-gondrin-regiment.html",
+      "url": "https://palousewargamingjournal.blogspot.com/2026/11/wss-french-gondrin-regiment.html",
+      "title": "WSS French Gondrin Regiment",
+      "source": "palouse",
+      "summary": "A hobby journal entry covering Ancients from Palouse Wargaming Journal. Filed under 28mm WSS, Ebor Miniatures.",
+      "date": "2026-12-01T00:23:59.272000+00:00",
+      "periods": [
+        "Ancients"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3Sjh5Xq5FDHbZyXuRWRxfB5nzc62w4BR07l2WocuGjTaVD2y2VN_RMrurP3j1r-P9vuNlicIBAHdETIHSGOYVMAC5I3PGLazFzvzNLxwvDZKdimSRlBLPiDGHtft2zdII06Srxx7pgw2W1PvmwT2In4tQIXipVmkHQJce0Fe4PnRnyydMlRUpCto4ooIB/s72-w400-h240-c/image.png",
+      "featured": false,
+      "discovered": "2026-12-01T05:52:45+00:00"
+    },
+    {
+      "id": "https://lecoqfou.blogspot.com/2026/11/cyber-monday-impulse-shopping.html",
+      "url": "https://lecoqfou.blogspot.com/2026/11/cyber-monday-impulse-shopping.html",
+      "title": "Cyber Monday impulse shopping",
+      "source": "lecoqfou",
+      "summary": "A hobby bench update covering Modern from Le Coq Fou. Topics include small scale.",
+      "date": "2026-11-30T23:12:18.478000+00:00",
+      "periods": [
+        "Modern"
+      ],
+      "type": "Painting & modeling",
+      "interests": [
+        "Small scale"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgLYrOTCYf0-afoT-ZJ0tEunxUPLvayxILBMfIUH72X9foQ3HsAHlFI94vVwzcBNUwmc5cmJHOyDeGopURERbcgvncIOZbPji6aTKRDd_3AtZfp4LlFx7zVkMaH38QIDpvRmuGXdYeDeCaICKS0NKZJWKF_IMSxZ0FcIJ0a87KxtLOuiOtk6c3HpCCij6hB/s320/framed_32ab6ebcbf08.webp",
+      "featured": false,
+      "discovered": "2026-12-01T05:52:45+00:00"
+    },
+    {
+      "id": "https://wargaming4grownups.blogspot.com/2026/11/why-did-i-buy-those-charles-great-in-dba.html",
+      "url": "https://wargaming4grownups.blogspot.com/2026/11/why-did-i-buy-those-charles-great-in-dba.html",
+      "title": "Why did I buy those? Charles the Great in DBA.",
+      "source": "grownups",
+      "summary": "A hobby news update covering Medieval from Wargaming for Grown Ups. Filed under Carolingians, DBA.",
+      "date": "2026-11-30T19:46:56.909000+00:00",
+      "periods": [
+        "Medieval"
+      ],
+      "type": "Hobby news",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPOPPSABZ3zTpYV9aNMVRRZMp7tl-hTpCWOEgfqeVEmyTvyfCn8NjSrHQuAd6VgYzbiruUdnDkB4hPtw7Gd2G590GHpraVxORz4ie1Sfq7R5d-sGuovnLy5l5FC7xWjCJI1NbQnpfT86w0AiXhDhFm6dUt4DROaSyCnGRCUsy3sa0qsASYgzrtvYMHaEj_/w640-h182/image.png",
+      "featured": false,
+      "discovered": "2026-12-01T05:52:45+00:00"
+    },
     {
       "id": "https://wargamingmiscellany.blogspot.com/2026/11/new-youtube-video-portable-napoleonic.html",
       "url": "https://wargamingmiscellany.blogspot.com/2026/11/new-youtube-video-portable-napoleonic.html",
