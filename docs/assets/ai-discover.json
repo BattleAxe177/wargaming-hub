@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-01T13:46:50Z",
+  "updated": "2026-12-02T13:53:20Z",
   "items": [
+    {
+      "url": "https://shedwars.blogspot.com/2023/12/the-battle-of-hattin-28mm-crusader.html",
+      "title": "The Battle of Hattin - a 28mm Crusader Wargame",
+      "source": "Shed Wars",
+      "date": "2023-12-06",
+      "summary": "Two Hail Caesar refights of Hattin include orders of battle and a comparison of scenario mechanics. After the first game failed to create sufficient urgency for the Crusaders to reach water, the second introduced recurring exhaustion losses and revised victory conditions, offering a useful example of iterative historical scenario design.",
+      "periods": [
+        "Medieval"
+      ],
+      "type": "Battle report",
+      "interests": [
+        "Scenario design",
+        "Historical battles",
+        "Crusades"
+      ],
+      "discoveredAt": "2026-12-02T13:53:20Z"
+    },
     {
       "url": "https://wargametorino.wordpress.com/2023/10/27/battaglia-di-hattin-hail-caesar-luglio-29-2023/",
       "title": "Battaglia di Hattin – Hail Caesar (Luglio 29, 2023)",
@@ -657,23 +674,6 @@
         "Memoir ’44"
       ],
       "discoveredAt": "2026-11-20T18:57:45Z"
-    },
-    {
-      "title": "Battle of Lal 2444BC",
-      "source": "Maxy Shadow",
-      "url": "https://maxyshadow.blogspot.com/2026/11/battle-of-lal-2444bc.html",
-      "date": "2026-11-14",
-      "summary": "A Mesopotamian tabletop pursuit comes down to two canal crossings and a hill the army of Ur must hold on turn 13. The report shows how terrain gives chariots, spearmen, and light bowmen distinct jobs.",
-      "periods": [
-        "Ancients"
-      ],
-      "type": "Battle report",
-      "interests": [
-        "Mesopotamia",
-        "Chariots",
-        "River crossings"
-      ],
-      "discoveredAt": "2026-11-20T18:57:45Z"
     }
   ],
   "discoveryHistory": {
@@ -718,6 +718,7 @@
     "https://www.jemimafawr.co.uk/2026/10/14/the-battle-of-wittenberg-2nd-october-1760-the-scenario/": "2026-11-20T18:57:45Z",
     "https://bonespoonminis.io/the-battle-of-monocacy-after-action-report-unioncon-2026/": "2026-11-20T18:57:45Z",
     "https://blog.vexillia.me.uk/2026/11/scourge-of-princes-army-builder.html": "2026-11-20T18:57:45Z",
-    "https://bobthepainter.blogspot.com/2026/11/siege-of-tobruk.html": "2026-11-20T18:57:45Z"
+    "https://bobthepainter.blogspot.com/2026/11/siege-of-tobruk.html": "2026-11-20T18:57:45Z",
+    "https://maxyshadow.blogspot.com/2026/11/battle-of-lal-2444bc.html": "2026-11-20T18:57:45Z"
   }
 }
