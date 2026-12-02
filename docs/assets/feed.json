@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T05:52:45+00:00",
+  "updated": "2026-12-02T02:57:01+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -202,6 +202,61 @@
     "terrainnews"
   ],
   "items": [
+    {
+      "id": "https://bloodybigbattles.blogspot.com/2026/12/balkan-wars-battlemats.html",
+      "url": "https://bloodybigbattles.blogspot.com/2026/12/balkan-wars-battlemats.html",
+      "title": "Balkan Wars battlemats",
+      "source": "bloodybig",
+      "summary": "A hobby journal entry from Bloody Big BATTLES!. Filed under 1912, 1913, Balkan Wars. Topics include scenario design.",
+      "date": "2026-12-01T12:52:00.297000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [
+        "Scenario design"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-QVc46vUB2k0rTWehjgDEbHHcc5Tqb8YBO2qbV_hd1ENxgxU_mDwlHR59ebzXbNUTqQzYgulNCz-QZNHgXcw7Yma61rFqCuyTKiZo0hMuyHckj8zT8TZfTZb1ZSDlToJmPG5yiMpiZzOaXXapvEnVSp8E5OIWGYOnC7vZN4erqrQh22XgDkWMLPh7/w512-h282/Kalimanchi.png",
+      "featured": false,
+      "discovered": "2026-12-02T02:57:01+00:00"
+    },
+    {
+      "id": "https://bloodybigbattles.blogspot.com/2026/12/pick-your-battle-for-bbb-bash-day-2027.html",
+      "url": "https://bloodybigbattles.blogspot.com/2026/12/pick-your-battle-for-bbb-bash-day-2027.html",
+      "title": "Pick your battle for BBB Bash Day 2027",
+      "source": "bloodybig",
+      "summary": "A hobby journal entry covering Napoleonic and American Civil War from Bloody Big BATTLES!. Filed under Bash Day, BBB, Bloody Big Battles.",
+      "date": "2026-12-01T09:31:59.679000+00:00",
+      "periods": [
+        "Napoleonic",
+        "American Civil War",
+        "19th Century"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "",
+      "featured": false,
+      "discovered": "2026-12-02T02:57:01+00:00"
+    },
+    {
+      "id": "https://wargamingmiscellany.blogspot.com/2026/12/the-next-portable-wargame-compendium.html",
+      "url": "https://wargamingmiscellany.blogspot.com/2026/12/the-next-portable-wargame-compendium.html",
+      "title": "The next Portable Wargame Compendium: The deadline has passed",
+      "source": "misc",
+      "summary": "A hobby journal entry covering Napoleonic from Wargaming Miscellany. Filed under Campaigns, Dominion of ..., La Belle Époque. Topics include small tables, scenario design.",
+      "date": "2026-12-01T09:29:00+00:00",
+      "periods": [
+        "Napoleonic"
+      ],
+      "type": "Hobby journal",
+      "interests": [
+        "Small tables",
+        "Scenario design"
+      ],
+      "image": "",
+      "featured": false,
+      "discovered": "2026-12-02T02:57:01+00:00"
+    },
     {
       "id": "https://palousewargamingjournal.blogspot.com/2026/11/wss-french-gondrin-regiment.html",
       "url": "https://palousewargamingjournal.blogspot.com/2026/11/wss-french-gondrin-regiment.html",
