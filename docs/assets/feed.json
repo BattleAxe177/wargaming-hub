@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T02:57:01+00:00",
+  "updated": "2026-12-03T02:35:57+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -202,6 +202,110 @@
     "terrainnews"
   ],
   "items": [
+    {
+      "id": "https://dusttears.blogspot.com/2026/12/starship-troopers-month.html",
+      "url": "https://dusttears.blogspot.com/2026/12/starship-troopers-month.html",
+      "title": "Starship Troopers month.....",
+      "source": "dusttears",
+      "summary": "A hobby bench update covering 19th Century from Dust, Tears & Dice. Filed under 3D Prints, 6mm, Mongoose Publishing. Topics include small scale.",
+      "date": "2026-12-02T22:28:20.446000+00:00",
+      "periods": [
+        "19th Century"
+      ],
+      "type": "Painting & modeling",
+      "interests": [
+        "Small scale"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgu0m7gqmDh5xInqQHbRD_LEPopuQ8mdUwEPkcZeNoOl7HIeII_myPLSYOXoCYZMHCVpHVsPfqnRNVn-v-jSqoha71wA_rRlp1Ee4z2EsTruyhE99fpzCsvuwQjLXhQx5ny5w09NeaqMsaHhZoGD7qxXVmXsnfdwS5X0zWsPOLFmVkIB7c5uHwPOH2qGA/w400-h300/IMG_6302.jpeg",
+      "featured": false,
+      "discovered": "2026-12-03T02:35:57+00:00"
+    },
+    {
+      "id": "https://lecoqfou.blogspot.com/2026/12/shopping-spree-continues.html",
+      "url": "https://lecoqfou.blogspot.com/2026/12/shopping-spree-continues.html",
+      "title": "Shopping spree continues...",
+      "source": "lecoqfou",
+      "summary": "A hobby bench update from Le Coq Fou. Filed under 16th Century, 6mm. Topics include small scale.",
+      "date": "2026-12-02T17:35:33.913000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Painting & modeling",
+      "interests": [
+        "Small scale"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYzd_7-IkIocZ7BGix52ngOMPfDXgIMp9AT292pR2KoGGkM-BwRohRFyq0n8P5rO9A4ohM-mgx2qyLW5uO_Bbs3LJj2_CnW9bix0p7H9NOXae2DNOjrhA5vFoiKlhrSbUVAgBLoP6UofiwFbiPsQ2WFAqybpXl3VfIaezS-TM74uvA9GaYmXE_J2MWRzbU/s320/mtd_arque1_1024x1024@2x.webp",
+      "featured": false,
+      "discovered": "2026-12-03T02:35:57+00:00"
+    },
+    {
+      "id": "https://bloodybigbattles.blogspot.com/2026/12/eight-turns-of-excitement-at-austerlitz.html",
+      "url": "https://bloodybigbattles.blogspot.com/2026/12/eight-turns-of-excitement-at-austerlitz.html",
+      "title": "Eight turns of excitement at Austerlitz",
+      "source": "bloodybig",
+      "summary": "A post on tabletop scenarios or rules covering Napoleonic from Bloody Big BATTLES!. Filed under 1805, BBB, Bloody Big Battles. Topics include scenario design.",
+      "date": "2026-12-02T11:24:21.778000+00:00",
+      "periods": [
+        "Napoleonic"
+      ],
+      "type": "Scenario & rules",
+      "interests": [
+        "Scenario design"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoraSdRjcSfdxOVC9D6pHntzmDtIcLGpyorYFPxic6k-qaNc08vPbjE76mhGkm0ZMzuIIuUtMtPD7kyX8cUnDxpGMfC4J_2Xb9918mzXaJX-_Ljcr8FBzC7thCYmIhyphenhyphenhNZyRXOaY_pgMtA-nDEjWQ-5Y9jxOWiYDt3AOFxkYtqTU-Aq72dwuOkor60/w565-h339/IMG_1775.JPG",
+      "featured": false,
+      "discovered": "2026-12-03T02:35:57+00:00"
+    },
+    {
+      "id": "https://wargamingmiscellany.blogspot.com/2026/12/twenty-million-hits.html",
+      "url": "https://wargamingmiscellany.blogspot.com/2026/12/twenty-million-hits.html",
+      "title": "Twenty million hits!",
+      "source": "misc",
+      "summary": "A hobby journal entry from Wargaming Miscellany. Filed under Million Hits!.",
+      "date": "2026-12-02T10:16:17.310000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "",
+      "featured": false,
+      "discovered": "2026-12-03T02:35:57+00:00"
+    },
+    {
+      "id": "https://wargaming4grownups.blogspot.com/2026/12/getting-gang-back-together-almost.html",
+      "url": "https://wargaming4grownups.blogspot.com/2026/12/getting-gang-back-together-almost.html",
+      "title": "Getting the Gang Back together. Almost",
+      "source": "grownups",
+      "summary": "A hobby journal entry from Wargaming for Grown Ups. Filed under From Pike to Bayonet, Ottomans.",
+      "date": "2026-12-02T10:08:46.913000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9-cgu6UbWAl8VcSmv-sZzC7tcyx2hbVoocrnAYpy3U7CIz6n4N4k93TcvF_n0Uf_vKg2jjBiVDiOND1A8IkoV0PL3UInvrYfnG-LrznZ5hhr9cUphguP014VyVmJ9htwQB4jG1JlkmQa4o666HjQvF5S9oVhvIX3OI5SRPCEwVYYOiJmjQMwXxVql1jDP/w640-h360/20261201_195853.jpg",
+      "featured": false,
+      "discovered": "2026-12-03T02:35:57+00:00"
+    },
+    {
+      "id": "https://warlord-community.warlordgames.com/bolt-action-what-comes-next",
+      "url": "https://warlord-community.warlordgames.com/bolt-action-what-comes-next",
+      "title": "Bolt Action: What Comes Next?",
+      "source": "warlord-community",
+      "summary": "A hobby news update from Warlord Games Community. Filed under Bolt Action: Third Edition, Bolt Action, Upcoming Releases. Topics include army lists.",
+      "date": "2026-12-02T09:38:13+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby news",
+      "interests": [
+        "Army lists"
+      ],
+      "image": "https://warlord-community.warlordgames.com/wp-content/uploads/2024/07/Bolt-Action-Third-Edition-Cover.png",
+      "featured": false,
+      "discovered": "2026-12-03T02:35:57+00:00"
+    },
     {
       "id": "https://bloodybigbattles.blogspot.com/2026/12/balkan-wars-battlemats.html",
       "url": "https://bloodybigbattles.blogspot.com/2026/12/balkan-wars-battlemats.html",
