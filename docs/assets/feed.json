@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T15:00:09+00:00",
+  "updated": "2026-12-04T16:38:17+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -200,6 +200,24 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "https://www.youtube.com/watch?v=Zs-gPiloXjs",
+      "url": "https://www.youtube.com/watch?v=Zs-gPiloXjs",
+      "title": "WW2’s Most Successful Airborne Attack?",
+      "source": "littlewarstv",
+      "summary": "A tabletop wargaming video covering World War II from Little Wars TV. Topics include normandy.",
+      "date": "2026-12-04T16:00:22+00:00",
+      "periods": [
+        "World War II"
+      ],
+      "type": "Hobby journal",
+      "interests": [
+        "Normandy"
+      ],
+      "image": "https://i3.ytimg.com/vi/Zs-gPiloXjs/hqdefault.jpg",
+      "featured": false,
+      "discovered": "2026-12-04T16:38:17+00:00"
+    },
     {
       "id": "https://sgtsteiner.blogspot.com/2026/12/vexillarius-new-rule-set-purchase.html",
       "url": "https://sgtsteiner.blogspot.com/2026/12/vexillarius-new-rule-set-purchase.html",
@@ -632,10 +650,10 @@
       "url": "https://lecoqfou.blogspot.com/2026/11/teeny-tiny-ravenna.html",
       "title": "Teeny Tiny Ravenna",
       "source": "lecoqfou",
-      "summary": "A tabletop game report from Le Coq Fou. Filed under 16th Century, 6mm, Battle Axe. Topics include small scale.",
+      "summary": "A tabletop game report covering Renaissance from Le Coq Fou. Filed under 16th Century, 6mm, Battle Axe. Topics include small scale.",
       "date": "2026-11-27T23:11:27.999000+00:00",
       "periods": [
-        "Mixed & general"
+        "Renaissance"
       ],
       "type": "Battle report",
       "interests": [
@@ -737,10 +755,10 @@
       "url": "https://lecoqfou.blogspot.com/2026/11/teeny-tiny-garigliano-aar.html",
       "title": "Teeny Tiny Garigliano (an AAR)",
       "source": "lecoqfou",
-      "summary": "A tabletop game report from Le Coq Fou. Filed under 16th Century, 6mm, Battle Axe. Topics include small scale, scenario design, fast play.",
+      "summary": "A tabletop game report covering Renaissance from Le Coq Fou. Filed under 16th Century, 6mm, Battle Axe. Topics include small scale, scenario design, fast play.",
       "date": "2026-11-26T18:48:21.608000+00:00",
       "periods": [
-        "Mixed & general"
+        "Renaissance"
       ],
       "type": "Battle report",
       "interests": [
