@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T04:30:22+00:00",
+  "updated": "2026-12-04T15:00:09+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -198,10 +198,72 @@
       "kind": "Independent blog"
     }
   ],
-  "failures": [
-    "terrainnews"
-  ],
+  "failures": [],
   "items": [
+    {
+      "id": "https://sgtsteiner.blogspot.com/2026/12/vexillarius-new-rule-set-purchase.html",
+      "url": "https://sgtsteiner.blogspot.com/2026/12/vexillarius-new-rule-set-purchase.html",
+      "title": "Vexillarius - another new rule set purchase",
+      "source": "sgtsteiner",
+      "summary": "A hobby journal entry covering Ancients from Sgt Steiner's Wargaming Blog. Filed under Ancients, Rules, Velillarius.",
+      "date": "2026-12-04T10:24:43.877000+00:00",
+      "periods": [
+        "Ancients"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBslqgEJ_OQztifRqHryTGDUpiUhIyQiFr2OH2JLMwodUYGF6lmLJm2HMtP6a92TdcJJkAoeRWAC54d42mX6Qm1c6A_sx7zQ2iApS8hcrAORp-RvtmWwO4jW-YuHhcdU2aWTRGeYYEJI_TQvHb_msphdlsKffroIEbTE_4T0BfN7-7D-eMF3zI/w284-h400/Vexillarius-Cover-600x844.png",
+      "featured": false,
+      "discovered": "2026-12-04T15:00:09+00:00"
+    },
+    {
+      "id": "https://wargamingmiscellany.blogspot.com/2026/12/to-monetise-or-not-to-monetise-that-is.html",
+      "url": "https://wargamingmiscellany.blogspot.com/2026/12/to-monetise-or-not-to-monetise-that-is.html",
+      "title": "To monetise or not to monetise, that is the question …",
+      "source": "misc",
+      "summary": "A hobby journal entry from Wargaming Miscellany. Filed under MIscellaneous musings.",
+      "date": "2026-12-04T09:43:00+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_uCLV8U2VvNj2FfA0tTwQu0IOSJdE8DzMafi16zwpFgr2iywem7e4ghv3o2a4FzXqW82SJe0sMgOtEyZiYyOa3YOI_8g_JOQ5bN9SWcnrF55Epgg6sh3f3RpAZtzanlLQUyRo6C5iv46xBHbjFUvWFtKBrZ5OB2KS7S_By08YMX4Uo2ASMIUA_YRfdis/s400/YouTubeIcon.jpg",
+      "featured": false,
+      "discovered": "2026-12-04T15:00:09+00:00"
+    },
+    {
+      "id": "https://warlord-community.warlordgames.com/now-you-sea-me-steffs-victory-at-sea-fleet",
+      "url": "https://warlord-community.warlordgames.com/now-you-sea-me-steffs-victory-at-sea-fleet",
+      "title": "Now You Sea Me – Steff’s Victory at Sea Fleet",
+      "source": "warlord-community",
+      "summary": "A hobby journal entry from Warlord Games Community. Filed under Victory at Sea, Collecting.",
+      "date": "2026-12-04T07:41:42+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://warlord-community.warlordgames.com/wp-content/uploads/2026/12/Victory-at-Seas-Japan-7-1024x683.jpg",
+      "featured": false,
+      "discovered": "2026-12-04T15:00:09+00:00"
+    },
+    {
+      "id": "http://wargameterrain.blogspot.com/2026/12/warlord-games-new-unbreakable-spartan.html",
+      "url": "http://wargameterrain.blogspot.com/2026/12/warlord-games-new-unbreakable-spartan.html",
+      "title": "Warlord Games: New Unbreakable Spartan Phalanx",
+      "source": "terrainnews",
+      "summary": "A hobby news update covering Ancients from Wargame News and Terrain. Filed under Historical, Wargame news, Warlord Games.",
+      "date": "2026-12-04T05:00:00+00:00",
+      "periods": [
+        "Ancients"
+      ],
+      "type": "Hobby news",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQ2-XnB2uN6-OcbrQ4grqbiLzsAHjJwnMzJK3QeE_LsQsHusPP_CXC2C-scQSDWU5jPUtLlVlbBtetEo_77AsU9TozYSEYUfoLzk6zkMNBPfpTd4Ht5YEWT2n-bXiBO2q6891Oxn_wss6E1m7iugWDAGzACjNgCwFmOGjitqVFEJ-LttnVtvvnYSWkL_E/s72-w640-h608-c/warlord.JPG",
+      "featured": false,
+      "discovered": "2026-12-04T15:00:09+00:00"
+    },
     {
       "id": "https://palousewargamingjournal.blogspot.com/2026/12/wss-irish-de-clare-regiment.html",
       "url": "https://palousewargamingjournal.blogspot.com/2026/12/wss-irish-de-clare-regiment.html",
