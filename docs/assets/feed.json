@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T02:35:57+00:00",
+  "updated": "2026-12-04T04:30:22+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -202,6 +202,38 @@
     "terrainnews"
   ],
   "items": [
+    {
+      "id": "https://palousewargamingjournal.blogspot.com/2026/12/wss-irish-de-clare-regiment.html",
+      "url": "https://palousewargamingjournal.blogspot.com/2026/12/wss-irish-de-clare-regiment.html",
+      "title": "WSS Irish de Clare Regiment",
+      "source": "palouse",
+      "summary": "A hobby bench update from Palouse Wargaming Journal. Filed under 28mm WSS, Ebor Miniatures.",
+      "date": "2026-12-03T14:51:36.394000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Painting & modeling",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9j4oQalUT6jkI7p-Iu4-t7YgJqbCQXFoKit2dN3jOtU6lSae85rRTDhoXoHe3AwLRz0iq7QvC0qEvrpGhyphenhyphenLrsio829p5G2STzRJ6vFL89TsmykYgMTNZfT_wuF-Krnf329Wk-gruxpH935X4MlwXyMFR5xCw5vFDxlaGQ3Ng2YeP9HwGh0W_L0jSzH7DU/s72-c/image.png",
+      "featured": false,
+      "discovered": "2026-12-04T04:30:22+00:00"
+    },
+    {
+      "id": "https://flintlockandtomahawk.blogspot.com/2026/12/virtual-lecture-north-of-america.html",
+      "url": "https://flintlockandtomahawk.blogspot.com/2026/12/virtual-lecture-north-of-america.html",
+      "title": "Virtual Lecture: North of America: Loyalists, Indigenous Nations, and the Borders of the Long American Revolution December 6, 2026",
+      "source": "flintlock",
+      "summary": "A hobby journal entry covering 18th Century from Flintlock & Tomahawk. Filed under American Revolution.",
+      "date": "2026-12-03T14:14:37.988000+00:00",
+      "periods": [
+        "18th Century"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "",
+      "featured": false,
+      "discovered": "2026-12-04T04:30:22+00:00"
+    },
     {
       "id": "https://dusttears.blogspot.com/2026/12/starship-troopers-month.html",
       "url": "https://dusttears.blogspot.com/2026/12/starship-troopers-month.html",
@@ -412,6 +444,22 @@
       "discovered": "2026-12-01T05:52:45+00:00"
     },
     {
+      "id": "https://battlegames.co.uk/problems-accessing-podcasts",
+      "url": "https://battlegames.co.uk/problems-accessing-podcasts",
+      "title": "Problems Accessing Podcasts",
+      "source": "battlegames",
+      "summary": "A hobby journal entry from Battlegames. Filed under Patreon.",
+      "date": "2026-11-29T18:22:00+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://i0.wp.com/c10.patreonusercontent.com/4/patreon-media/p/post/176733624/572c5a2296aa40288dc155c800f9fae8/eyJhIjoxLCJ3Ijo4MjB9/1.jpg?w=678&ssl=1",
+      "featured": false,
+      "discovered": "2026-12-04T04:30:22+00:00"
+    },
+    {
       "id": "https://wargamingmiscellany.blogspot.com/2026/11/new-youtube-video-portable-napoleonic.html",
       "url": "https://wargamingmiscellany.blogspot.com/2026/11/new-youtube-video-portable-napoleonic.html",
       "title": "New YouTube video: The Portable Napoleonic Wargame: Brigade rules in action: The Battle of Porter's Ridge",
@@ -570,6 +618,22 @@
       "image": "https://i2.ytimg.com/vi/YFx_4j76FIc/hqdefault.jpg",
       "featured": false,
       "discovered": "2026-11-27T23:31:40+00:00"
+    },
+    {
+      "id": "https://battlegames.co.uk/battlechat-126-with-worldbuilder-joe-bilton",
+      "url": "https://battlegames.co.uk/battlechat-126-with-worldbuilder-joe-bilton",
+      "title": "Battlechat 126 with Worldbuilder Joe Bilton",
+      "source": "battlegames",
+      "summary": "A hobby journal entry covering World War II from Battlegames. Filed under Patreon.",
+      "date": "2026-11-27T11:39:30+00:00",
+      "periods": [
+        "World War II"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://i0.wp.com/c10.patreonusercontent.com/4/patreon-media/p/post/175815661/5a50550aae7841d9915778f7922d6a18/eyJhIjoxLCJ3Ijo4MjB9/1.jpg?w=678&ssl=1",
+      "featured": false,
+      "discovered": "2026-12-04T04:30:22+00:00"
     },
     {
       "id": "https://palousewargamingjournal.blogspot.com/2026/11/on-reliability-of-data-in-2026.html",
@@ -761,6 +825,22 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxqFzYDIwP5fIAC5a6TCaGuh7TrW3juqp8F8K3X0p8IQq3nYQa6Mwz-m75MB32Acn_O7NQupUZM9-ozeVyBq1AHSk6FC24xUgdMSCvfkL8lUAOzIgSb7zmugsiitEV8dUyMmWbu_QMeb5_rKT5mvvi9s80IuQdqIq8nCyl-QIS6ZN5sOIefsCWEbh1smWG/s72-w400-h134-c/image.png",
       "featured": false,
       "discovered": "2026-11-24T13:53:53+00:00"
+    },
+    {
+      "id": "https://battlegames.co.uk/worldbuilding",
+      "url": "https://battlegames.co.uk/worldbuilding",
+      "title": "Worldbuilding",
+      "source": "battlegames",
+      "summary": "A hobby journal entry from Battlegames. Filed under Patreon.",
+      "date": "2026-11-24T11:35:58+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "",
+      "featured": false,
+      "discovered": "2026-12-04T04:30:22+00:00"
     },
     {
       "id": "https://lecoqfou.blogspot.com/2026/11/more-teeny-tiny-italian-wars.html",
