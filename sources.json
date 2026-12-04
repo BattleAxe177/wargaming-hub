@@ -368,6 +368,18 @@
     "site": "https://lecoqfou.blogspot.com/",
     "feed": "https://lecoqfou.blogspot.com/feeds/posts/default?max-results=25",
     "description": "Italian Wars, small-scale painting and fast-play rules experiments.",
-    "kind": "Independent blog"
+    "kind": "Independent blog",
+    "editorial": {
+      "Teeny Tiny Ravenna": {
+        "periods": [
+          "Renaissance"
+        ]
+      },
+      "Teeny Tiny Garigliano (an AAR)": {
+        "periods": [
+          "Renaissance"
+        ]
+      }
+    }
   }
 ]
