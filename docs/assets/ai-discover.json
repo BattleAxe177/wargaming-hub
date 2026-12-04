@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-02T13:53:20Z",
+  "updated": "2026-12-04T13:26:38Z",
   "items": [
+    {
+      "url": "https://thewarcrow.blogspot.com/2025/12/the-battle-of-fornovo-1495-using.html",
+      "title": "The Battle of Fornovo, 1495. Using Warlord's Pike and Shotte rules.",
+      "source": "The War Crow",
+      "date": "2025-12-09",
+      "summary": "A three-player Italian Wars refight gives the French an escape objective and the Venetian League the task of intercepting them across a river. Reduced movement and disorder checks make crossing difficult, while light cavalry already across the river threatens French artillery. The game ends in a draw, offering useful ideas for asymmetric historical scenarios.",
+      "periods": [
+        "Renaissance"
+      ],
+      "type": "Battle report",
+      "interests": [
+        "Italian Wars",
+        "Scenario design",
+        "Historical battles"
+      ],
+      "discoveredAt": "2026-12-04T13:26:38Z"
+    },
     {
       "url": "https://shedwars.blogspot.com/2023/12/the-battle-of-hattin-28mm-crusader.html",
       "title": "The Battle of Hattin - a 28mm Crusader Wargame",
@@ -657,23 +674,6 @@
         "Combined arms"
       ],
       "discoveredAt": "2026-11-20T18:57:45Z"
-    },
-    {
-      "title": "Du mont Suribachi aux côteaux de la Marne: Iwo Jima 3D",
-      "source": "Les Fig’s de Syl",
-      "url": "https://lesfigsdesyl.blogspot.com/2026/11/du-mont-suribachi-aux-coteaux-de-la.html",
-      "date": "2026-11-17",
-      "summary": "This French-language photo report shows a three-dimensional Memoir ’44 table with a fortified Mount Suribachi, hidden Japanese positions, and a buried tank. The narrow finish makes the airfield’s value as a victory objective easy to see.",
-      "periods": [
-        "World War II"
-      ],
-      "type": "Battle report",
-      "interests": [
-        "Iwo Jima",
-        "Terrain",
-        "Memoir ’44"
-      ],
-      "discoveredAt": "2026-11-20T18:57:45Z"
     }
   ],
   "discoveryHistory": {
@@ -719,6 +719,7 @@
     "https://bonespoonminis.io/the-battle-of-monocacy-after-action-report-unioncon-2026/": "2026-11-20T18:57:45Z",
     "https://blog.vexillia.me.uk/2026/11/scourge-of-princes-army-builder.html": "2026-11-20T18:57:45Z",
     "https://bobthepainter.blogspot.com/2026/11/siege-of-tobruk.html": "2026-11-20T18:57:45Z",
-    "https://maxyshadow.blogspot.com/2026/11/battle-of-lal-2444bc.html": "2026-11-20T18:57:45Z"
+    "https://maxyshadow.blogspot.com/2026/11/battle-of-lal-2444bc.html": "2026-11-20T18:57:45Z",
+    "https://lesfigsdesyl.blogspot.com/2026/11/du-mont-suribachi-aux-coteaux-de-la.html": "2026-11-20T18:57:45Z"
   }
 }
