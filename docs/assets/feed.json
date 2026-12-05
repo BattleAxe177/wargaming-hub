@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:58:56+00:00",
+  "updated": "2026-12-05T18:08:14+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -201,6 +201,54 @@
   "failures": [],
   "items": [
     {
+      "id": "https://altefritz.blogspot.com/2026/12/leuthen-day.html",
+      "url": "https://altefritz.blogspot.com/2026/12/leuthen-day.html",
+      "title": "Leuthen Day",
+      "source": "fritz",
+      "summary": "A hobby bench update covering 18th Century from Der Alte Fritz Journal. Filed under Leuthen.",
+      "date": "2026-12-05T18:06:54.790000+00:00",
+      "periods": [
+        "18th Century"
+      ],
+      "type": "Painting & modeling",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4gp2-vLMv6FFY1-oJo2lWvDS9pp-c2Gp19Gjj_9aj7GvJSf-G_aBVVClY8HkMgfflU3HLGtGiARIbyzv1CZ7k2MlI4FIhID6xOwT8yYJKyglaOf2hdxRksLLob5hiKRRRxRJnrIQElJnzVxH6Oib1dulNjHAy_Ocwmd3ulprrxbtOeLlG6dyHorcHAXQ/w400-h319/Image%202.jpeg",
+      "featured": false,
+      "discovered": "2026-12-05T18:08:14+00:00"
+    },
+    {
+      "id": "https://sgtsteiner.blogspot.com/2026/12/vexillarius-solo-try.html",
+      "url": "https://sgtsteiner.blogspot.com/2026/12/vexillarius-solo-try.html",
+      "title": "Vexillarius - a solo try",
+      "source": "sgtsteiner",
+      "summary": "A hobby journal entry covering Ancients from Sgt Steiner's Wargaming Blog. Filed under Ancients, Miniatures, Solo.",
+      "date": "2026-12-05T11:26:35.564000+00:00",
+      "periods": [
+        "Ancients"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiMrbyHsoktC1Bxw7vxqydYvMHZiYEpuE9HuMC9CjmgsC03ZhP4EixzQ7hbrtoh0M3tPHmp2b-J6EJbGgWDCOueWbFdETTreKwA9IWu2JGbzWMveFIv6b-Ru_tN062zQN3HQL5oz8AJjSNlOqm-3UvXkRiWrcERMpcZ6KgmruVH3Bl8IAXaRnin/s320/Vexillarius-Cover-600x844.png",
+      "featured": false,
+      "discovered": "2026-12-05T18:08:14+00:00"
+    },
+    {
+      "id": "https://wargamingmiscellany.blogspot.com/2026/12/found-in-works.html",
+      "url": "https://wargamingmiscellany.blogspot.com/2026/12/found-in-works.html",
+      "title": "Found in The Works",
+      "source": "misc",
+      "summary": "A hobby bench update from Wargaming Miscellany. Filed under Terrain.",
+      "date": "2026-12-05T09:40:00+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Painting & modeling",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZpyQybQHmuPC4qjwrJl30xpuvTm0ohkkPysQpOO4kbcVIkUVV5K30hN5FV0aNR-bTf-WwDD_Hxfq3Lv0vUp7F-FCZYaGyoWTDDvTXAj6vOnkYpAhTZyx9XFigYy3xMiy1pNRC7YU2uSQLqUwKhjBB7DYgEIB28yqTF1b5xtzTOzVSTp5ogrhhznrYIYo/s400/Scatter01.jpeg",
+      "featured": false,
+      "discovered": "2026-12-05T18:08:14+00:00"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=Zs-gPiloXjs",
       "url": "https://www.youtube.com/watch?v=Zs-gPiloXjs",
       "title": "WW2’s Most Successful Airborne Attack?",
@@ -223,7 +271,7 @@
       "url": "https://sgtsteiner.blogspot.com/2026/12/vexillarius-new-rule-set-purchase.html",
       "title": "Vexillarius - another new rule set purchase",
       "source": "sgtsteiner",
-      "summary": "A hobby journal entry covering Ancients from Sgt Steiner's Wargaming Blog. Filed under Ancients, Rules, Velillarius.",
+      "summary": "A hobby journal entry covering Ancients from Sgt Steiner's Wargaming Blog. Filed under Ancients, Rules, Vexillarius.",
       "date": "2026-12-04T10:24:43.877000+00:00",
       "periods": [
         "Ancients"
