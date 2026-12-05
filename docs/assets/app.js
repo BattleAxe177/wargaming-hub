@@ -32,12 +32,27 @@ function articleKey(raw) {
   }
 }
 
+function labelLookup(values, aliases) {
+  return new Map([...values.map(value => [value.toLowerCase(), value]), ...aliases]);
+}
+
+const periodLabels = labelLookup(periods, [
+  ["wwii", "World War II"], ["general", "Mixed & general"]
+]);
+const kindLabels = labelLookup(kinds, [["scenario design", "Scenario & rules"]]);
+
+function canonicalLabel(value, lookup) {
+  const label = typeof value === "string" ? value.trim() : "";
+  return lookup.get(label.toLowerCase()) ?? label;
+}
+
 function articleSignals(item) {
   const labels = values => Array.isArray(values) ? [...new Set(values.filter(value =>
     typeof value === "string" && value.length <= 120))].slice(0, 24) : [];
   return {
     source: typeof item.source === "string" ? item.source.slice(0, 250) : "",
-    periods: labels(item.periods), type: typeof item.type === "string" ? item.type.slice(0, 120) : "",
+    periods: labels(Array.isArray(item.periods) ? item.periods.map(value => canonicalLabel(value, periodLabels)).filter(Boolean) : []),
+    type: canonicalLabel(item.type, kindLabels).slice(0, 120),
     interests: labels(item.interests)
   };
 }
@@ -376,7 +391,7 @@ async function loadAiEdition() {
       if (!key || !/^https:\/\//i.test(item.url) || seen.has(key)) continue;
       seen.add(key);
       items.push({
-        ...item, id: item.url,
+        ...item, ...articleSignals(item), id: item.url,
         date: typeof item.date === "string" && Number.isFinite(Date.parse(item.date)) ? item.date : null,
         image: (typeof item.image === "string" && /^https:\/\//i.test(item.image)) ? item.image : undefined
       });

@@ -10,6 +10,45 @@ TITLE_PREFIX = "AI Discover candidate — "
 FIELDS = {"url", "title", "source", "date", "summary", "periods", "type", "interests", "image", "imageRights"}
 
 
+PERIOD_LABELS = {
+    label.casefold(): label for label in (
+        "Ancients", "Medieval", "Renaissance", "18th Century", "Napoleonic",
+        "American Civil War", "19th Century", "World War I", "Interwar",
+        "World War II", "Modern", "Mixed & general",
+    )
+}
+PERIOD_LABELS.update({"wwii": "World War II", "general": "Mixed & general"})
+TYPE_LABELS = {
+    label.casefold(): label for label in (
+        "Battle report", "Painting & modeling", "Scenario & rules", "Forum discussion",
+        "Hobby news", "Hobby journal",
+    )
+}
+TYPE_LABELS["scenario design"] = "Scenario & rules"
+
+
+def canonical_label(value, labels):
+    if not isinstance(value, str):
+        return value
+    value = value.strip()
+    return labels.get(value.casefold(), value)
+
+
+def canonical_metadata(article):
+    result = dict(article)
+    if isinstance(article.get("periods"), list):
+        # Keep nonstandard subject labels, and let validation handle malformed entries.
+        periods = []
+        for raw in article["periods"]:
+            label = canonical_label(raw, PERIOD_LABELS)
+            if label not in periods:
+                periods.append(label)
+        result["periods"] = periods
+    if "type" in article:
+        result["type"] = canonical_label(article["type"], TYPE_LABELS)
+    return result
+
+
 def integrate(previous, submission, stamp, *, feed_items=()):
     require(isinstance(submission, dict) and set(submission) == {"preferenceMode", "items"},
             "Expected a JSON object with preferenceMode and items")
@@ -25,7 +64,7 @@ def integrate(previous, submission, stamp, *, feed_items=()):
         key = discovery_key(item["url"])
         if key not in seen:
             seen.add(key)
-            additions.append({**item, "discoveredAt": stamp})
+            additions.append({**canonical_metadata(item), "discoveredAt": stamp})
     if not additions:
         return previous, 0, mode
     ordered = sorted(additions + previous["items"],

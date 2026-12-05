@@ -7,10 +7,10 @@ const app = fs.readFileSync("docs/assets/app.js", "utf8").replace(/initialize\(\
 const old = "2026-11-21T08:00:00Z";
 const fresh = "2026-11-22T08:00:00Z";
 
-function load(previous = {}) {
+function load(previous = {}, globals = {}) {
   let saved = JSON.stringify(previous);
   const localStorage = {getItem: () => saved, setItem: (_, value) => { saved = value; }};
-  const context = vm.createContext({URL, localStorage});
+  const context = vm.createContext({URL, localStorage, ...globals});
   vm.runInContext(app, context);
   return {
     run: source => vm.runInContext(source, context),
@@ -57,4 +57,24 @@ test("AI Discover hides regular-feed duplicates and keeps other posts from the s
     {url: "https://elsewhere.net/post", title: "Other source"}
   ], [{url: "http://example.net/post/?m=1#comments"}]).map(item => item.title).join(",")`);
   assert.equal(titles, "Different article,Other source");
+});
+
+test("AI Discover maps legacy labels to the controls without dropping other topics", async () => {
+  const edition = {items: [
+    {url: "https://example.net/normandy", periods: [" WWII ", "World War II"], type: "battle report"},
+    {url: "https://example.net/pavia", periods: ["Italian Wars", "renaissance"], type: "scenario design"},
+    {url: "https://example.net/terrain", periods: ["General"], type: "Painting & modeling"}
+  ]};
+  const app = load({}, {
+    location: {hash: ""},
+    fetch: async () => ({ok: true, json: async () => edition})
+  });
+  await app.run("loadAiEdition()");
+  const matched = app.run(`[
+    ["World War II", "Battle report"],
+    ["Renaissance", "Scenario & rules"],
+    ["Mixed & general", "Painting & modeling"]
+  ].map(([period, kind]) => aiEdition.items.find(item =>
+    item.periods.includes(period) && item.type === kind).periods.join("/")).join(",")`);
+  assert.equal(matched, "World War II,Italian Wars/Renaissance,Mixed & general");
 });
