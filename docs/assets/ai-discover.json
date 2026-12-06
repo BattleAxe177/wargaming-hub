@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-04T13:26:38Z",
+  "updated": "2026-12-06T13:58:32Z",
   "items": [
+    {
+      "url": "https://wabcorner.blogspot.com/2025/10/pike-shotte-italian-wars-battle-of.html",
+      "title": "Pike & Shotte Italian Wars - Battle of Bicocca",
+      "source": "WAB Corner",
+      "date": "2025-10-03",
+      "summary": "A seven-turn Bicocca refight tests how defensive terrain and command activation affect the Swiss assault and French cavalry. The author explains the treatment of the sunken road and ditch, why the French never reached the baggage camp, and possible adjustments to artillery deployment for future games.",
+      "periods": [
+        "Renaissance"
+      ],
+      "type": "Battle report",
+      "interests": [
+        "Italian Wars",
+        "Scenario design",
+        "Terrain"
+      ],
+      "discoveredAt": "2026-12-06T13:58:32Z"
+    },
     {
       "url": "https://thewarcrow.blogspot.com/2025/12/the-battle-of-fornovo-1495-using.html",
       "title": "The Battle of Fornovo, 1495. Using Warlord's Pike and Shotte rules.",
@@ -657,23 +674,6 @@
         "Weathering"
       ],
       "discoveredAt": "2026-11-21T13:30:10Z"
-    },
-    {
-      "title": "Italy 1943 - I Haven't The Foggia'st - Monty's Casino Campaign Turn 1",
-      "source": "Wargames With Toy Soldiers",
-      "url": "https://wargameswithtoysoldier1685-1985.blogspot.com/2026/11/italy-1943-i-havent-foggiast-montys.html",
-      "date": "2026-11-18",
-      "summary": "A British advance off the Foggia plain opens a 1943 mini-campaign. One reconnaissance unit works around the flank while the main force attacks a rocky outcrop, giving the game two linked problems on the same table.",
-      "periods": [
-        "World War II"
-      ],
-      "type": "Battle report",
-      "interests": [
-        "Italy 1943",
-        "Campaigns",
-        "Combined arms"
-      ],
-      "discoveredAt": "2026-11-20T18:57:45Z"
     }
   ],
   "discoveryHistory": {
@@ -720,6 +720,7 @@
     "https://blog.vexillia.me.uk/2026/11/scourge-of-princes-army-builder.html": "2026-11-20T18:57:45Z",
     "https://bobthepainter.blogspot.com/2026/11/siege-of-tobruk.html": "2026-11-20T18:57:45Z",
     "https://maxyshadow.blogspot.com/2026/11/battle-of-lal-2444bc.html": "2026-11-20T18:57:45Z",
-    "https://lesfigsdesyl.blogspot.com/2026/11/du-mont-suribachi-aux-coteaux-de-la.html": "2026-11-20T18:57:45Z"
+    "https://lesfigsdesyl.blogspot.com/2026/11/du-mont-suribachi-aux-coteaux-de-la.html": "2026-11-20T18:57:45Z",
+    "https://wargameswithtoysoldier1685-1985.blogspot.com/2026/11/italy-1943-i-havent-foggiast-montys.html": "2026-11-20T18:57:45Z"
   }
 }
