@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:37:01+00:00",
+  "updated": "2026-12-07T22:59:17+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -201,6 +201,44 @@
   "failures": [],
   "items": [
     {
+      "id": "https://bloodybigbattles.blogspot.com/2026/12/peninsular-war-battlemats.html",
+      "url": "https://bloodybigbattles.blogspot.com/2026/12/peninsular-war-battlemats.html",
+      "title": "Peninsular War battlemats",
+      "source": "bloodybig",
+      "summary": "A post on tabletop scenarios or rules covering Napoleonic from Bloody Big BATTLES!. Filed under BBB, Bloody Big Battles, Napoleonic. Topics include scenario design.",
+      "date": "2026-12-07T10:59:25.242000+00:00",
+      "periods": [
+        "Napoleonic"
+      ],
+      "type": "Scenario & rules",
+      "interests": [
+        "Scenario design"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjiTAtPBvqYjsbrDA5cGrCAUHCBAc2TlUpbh-D_XznL36RvLRyfs3C1QFXTc_hdT97xXzA1r-ivdMyeZc5r9dc_q6ilu4__IEgMT2CuYwTSuxrXAVbhN0i_JTOLmoGyOPTS-qZpLIZzbcLhC9kPnUc_-ElVEjY_urtaRtQ-QAiM6KDWaOka6hi4a1ps/w585-h305/Salamanca%20battlemat.png",
+      "featured": false,
+      "discovered": "2026-12-07T22:59:17+00:00"
+    },
+    {
+      "id": "https://wargamingmiscellany.blogspot.com/2026/12/the-fifth-portable-wargame-compendium.html",
+      "url": "https://wargamingmiscellany.blogspot.com/2026/12/the-fifth-portable-wargame-compendium.html",
+      "title": "The Fifth Portable Wargame Compendium: Contents",
+      "source": "misc",
+      "summary": "A tabletop game report covering Ancients and Napoleonic from Wargaming Miscellany. Filed under Ancients, Battle Report, Campaigns. Topics include small tables, scenario design.",
+      "date": "2026-12-07T09:53:00+00:00",
+      "periods": [
+        "Ancients",
+        "Napoleonic"
+      ],
+      "type": "Battle report",
+      "interests": [
+        "Small tables",
+        "Scenario design"
+      ],
+      "image": "",
+      "featured": false,
+      "discovered": "2026-12-07T22:59:17+00:00"
+    },
+    {
       "id": "https://lecoqfou.blogspot.com/2026/12/mental-dithering.html",
       "url": "https://lecoqfou.blogspot.com/2026/12/mental-dithering.html",
       "title": "Mental Dithering",
@@ -218,6 +256,22 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-siPPYQtFMdJfGmouYacnkqRpYrWhAyedBGzjO6pfxxU96CVtCdwnc9Z06ZqUMWiCYLJL3YojL67_3VKwiWrJfgqlmSriW_cx3SaljHq_NTr8EWzBoFh9tNCt-v7Jc0nQFF3tPUJ8ZqJ23eyDIvWc3pynjiolrIhKC7PtjOFPLi0yJ5ewL4g40fo-2WyU/s320/1000091009.jpg",
       "featured": false,
       "discovered": "2026-12-07T08:37:01+00:00"
+    },
+    {
+      "id": "https://www.karwansaraypublishers.com/blogs/wss-blog/you-me-and-ai",
+      "url": "https://www.karwansaraypublishers.com/blogs/wss-blog/you-me-and-ai",
+      "title": "You, me and AI",
+      "source": "wss",
+      "summary": "A hobby journal entry covering Ancients from Wargames, Soldiers & Strategy.",
+      "date": "2026-12-06T23:00:00+00:00",
+      "periods": [
+        "Ancients"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://cdn.shopify.com/s/files/1/0296/7067/0384/files/noai-bg.png?v=1788945372",
+      "featured": false,
+      "discovered": "2026-12-07T22:59:17+00:00"
     },
     {
       "id": "https://dusttears.blogspot.com/2026/12/fondlers-rifles-sharp-practice-scenario.html",
