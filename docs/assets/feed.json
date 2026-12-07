@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:58:38+00:00",
+  "updated": "2026-12-07T00:21:30+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -200,6 +200,24 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "https://dusttears.blogspot.com/2026/12/fondlers-rifles-sharp-practice-scenario.html",
+      "url": "https://dusttears.blogspot.com/2026/12/fondlers-rifles-sharp-practice-scenario.html",
+      "title": "Fondlers Rifles - A Sharp Practice Scenario",
+      "source": "dusttears",
+      "summary": "A post on tabletop scenarios or rules covering Napoleonic from Dust, Tears & Dice. Filed under AAR's, Napoleonic, Sharp Practice. Topics include scenario design.",
+      "date": "2026-12-06T19:27:15.479000+00:00",
+      "periods": [
+        "Napoleonic"
+      ],
+      "type": "Scenario & rules",
+      "interests": [
+        "Scenario design"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdxuPiIOINXaOO9uglwRo0XNINrg8APei5oMij9hEfU5YrzVAkWb3BeXzdryXKlZGH2iAfi1SL6IlxU0Z5Iw2r7MBgC5j8Fjg8qpT0vVarIVrcr-Wtug6ncpmtt25yVBY-BDfxy6DUAgkqyh6KBpMAAg72faeKpZKDUAE-Ge2vVPci4YGmCkzqTgZ3vA/w400-h300/IMG_6486.jpeg",
+      "featured": false,
+      "discovered": "2026-12-07T00:21:30+00:00"
+    },
     {
       "id": "https://palousewargamingjournal.blogspot.com/2026/12/a-most-dangerous-time-in-2026.html",
       "url": "https://palousewargamingjournal.blogspot.com/2026/12/a-most-dangerous-time-in-2026.html",
