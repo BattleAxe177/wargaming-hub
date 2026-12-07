@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-06T13:58:32Z",
+  "updated": "2026-12-07T13:10:08Z",
   "items": [
+    {
+      "url": "https://musingswargameslife.blogspot.com/2026/11/the-road-to-milan-bob-hope-and-no-hope.html",
+      "title": "The Road to Milan: Bob Hope and No Hope",
+      "source": "Musings on Wargaming and Life",
+      "date": "2026-11-25",
+      "summary": "George Anderson tests an AI-assisted Italian Wars scenario using Furioso, with French forces tasked with securing a bridge and crossroads against the Spanish. The report examines adjustments to force size and fieldworks, unexpectedly resilient French pikemen, and possible revisions to Spanish infantry and Swiss combat ratings after the game.",
+      "periods": [
+        "Renaissance"
+      ],
+      "type": "Battle report",
+      "interests": [
+        "Italian Wars",
+        "Scenario design",
+        "Rules"
+      ],
+      "discoveredAt": "2026-12-07T13:10:08Z"
+    },
     {
       "url": "https://wabcorner.blogspot.com/2025/10/pike-shotte-italian-wars-battle-of.html",
       "title": "Pike & Shotte Italian Wars - Battle of Bicocca",
@@ -656,24 +673,6 @@
         "Scenario design"
       ],
       "discoveredAt": "2026-11-21T13:30:10Z"
-    },
-    {
-      "title": "Impudent Mortal Brick Walls for Toys for Tots",
-      "source": "The Wachtmeister's Patrol",
-      "sourceUrl": "https://wachtmeisterspatrol.com/",
-      "url": "https://wachtmeisterspatrol.com/2026/10/28/impudent-mortal-brick-walls-for-toys-for-tots/",
-      "date": "2026-10-28",
-      "summary": "A quick terrain-painting sequence turns brick wall sections into weathered cover: red primer, mottled brown sprays, a black-and-white oil wash, flock and aged posters. The methods transfer readily to ruined historical town walls.",
-      "periods": [
-        "Mixed & general"
-      ],
-      "type": "Painting & modeling",
-      "interests": [
-        "Terrain",
-        "Brick walls",
-        "Weathering"
-      ],
-      "discoveredAt": "2026-11-21T13:30:10Z"
     }
   ],
   "discoveryHistory": {
@@ -721,6 +720,7 @@
     "https://bobthepainter.blogspot.com/2026/11/siege-of-tobruk.html": "2026-11-20T18:57:45Z",
     "https://maxyshadow.blogspot.com/2026/11/battle-of-lal-2444bc.html": "2026-11-20T18:57:45Z",
     "https://lesfigsdesyl.blogspot.com/2026/11/du-mont-suribachi-aux-coteaux-de-la.html": "2026-11-20T18:57:45Z",
-    "https://wargameswithtoysoldier1685-1985.blogspot.com/2026/11/italy-1943-i-havent-foggiast-montys.html": "2026-11-20T18:57:45Z"
+    "https://wargameswithtoysoldier1685-1985.blogspot.com/2026/11/italy-1943-i-havent-foggiast-montys.html": "2026-11-20T18:57:45Z",
+    "https://wachtmeisterspatrol.com/2026/10/28/impudent-mortal-brick-walls-for-toys-for-tots/": "2026-11-21T13:30:10Z"
   }
 }
