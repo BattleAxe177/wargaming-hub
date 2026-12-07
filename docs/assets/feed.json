@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T00:21:30+00:00",
+  "updated": "2026-12-07T08:37:01+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -200,6 +200,25 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "https://lecoqfou.blogspot.com/2026/12/mental-dithering.html",
+      "url": "https://lecoqfou.blogspot.com/2026/12/mental-dithering.html",
+      "title": "Mental Dithering",
+      "source": "lecoqfou",
+      "summary": "A hobby bench update covering World War II from Le Coq Fou. Filed under 16th Century, Basing, Company Commander. Topics include small scale, italian wars.",
+      "date": "2026-12-06T23:16:37.762000+00:00",
+      "periods": [
+        "World War II"
+      ],
+      "type": "Painting & modeling",
+      "interests": [
+        "Small scale",
+        "Italian Wars"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-siPPYQtFMdJfGmouYacnkqRpYrWhAyedBGzjO6pfxxU96CVtCdwnc9Z06ZqUMWiCYLJL3YojL67_3VKwiWrJfgqlmSriW_cx3SaljHq_NTr8EWzBoFh9tNCt-v7Jc0nQFF3tPUJ8ZqJ23eyDIvWc3pynjiolrIhKC7PtjOFPLi0yJ5ewL4g40fo-2WyU/s320/1000091009.jpg",
+      "featured": false,
+      "discovered": "2026-12-07T08:37:01+00:00"
+    },
     {
       "id": "https://dusttears.blogspot.com/2026/12/fondlers-rifles-sharp-practice-scenario.html",
       "url": "https://dusttears.blogspot.com/2026/12/fondlers-rifles-sharp-practice-scenario.html",
