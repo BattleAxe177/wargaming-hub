@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-07T13:10:08Z",
+  "updated": "2026-12-08T13:16:45Z",
   "items": [
+    {
+      "url": "https://bmhga.com/2026/11/12/gaming-alliance-st-louis-november-game-day-west-command-con-lite-sicily-double-blind/",
+      "title": "Gaming Alliance – St. Louis November Game Day West Command Con Lite Sicily Double Blind",
+      "source": "Big Muddy Historical Gaming Alliance",
+      "date": "2026-11-12",
+      "summary": "Mark Lueckenhoff reports on a double-blind tabletop recreation of the Allied invasion of Sicily using custom three-dimensional boards. The game illustrates how hidden information, supply constraints, airborne setbacks and competing Allied advances shape a campaign. Although the Allies eventually captured Messina, the umpire judged the Axis evacuation a victory, offering an interesting example of asymmetric campaign objectives.",
+      "periods": [
+        "World War II"
+      ],
+      "type": "Battle report",
+      "interests": [
+        "Scenario design",
+        "Campaigns",
+        "Sicily"
+      ],
+      "discoveredAt": "2026-12-08T13:16:45Z"
+    },
     {
       "url": "https://musingswargameslife.blogspot.com/2026/11/the-road-to-milan-bob-hope-and-no-hope.html",
       "title": "The Road to Milan: Bob Hope and No Hope",
@@ -655,24 +672,6 @@
         "Campaign ideas"
       ],
       "discoveredAt": "2026-11-21T13:30:10Z"
-    },
-    {
-      "title": "The Battle of Wittenberg, 2nd October 1760 (The Game)",
-      "source": "Jemima Fawr's Miniature Wargames Blog",
-      "sourceUrl": "https://www.jemimafawr.co.uk/",
-      "url": "https://www.jemimafawr.co.uk/2026/11/01/the-battle-of-wittenberg-2nd-october-1760-the-game/",
-      "date": "2026-11-01",
-      "summary": "The follow-up to the published Wittenberg scenario puts Prussian redoubts under pressure from the larger Reichsarmee. The 15mm Tricorn refight shows how artillery, delayed orders and shifting flank threats can make an unequal battle interesting.",
-      "periods": [
-        "18th Century"
-      ],
-      "type": "Battle report",
-      "interests": [
-        "Seven Years War",
-        "Tricorn",
-        "Scenario design"
-      ],
-      "discoveredAt": "2026-11-21T13:30:10Z"
     }
   ],
   "discoveryHistory": {
@@ -721,6 +720,7 @@
     "https://maxyshadow.blogspot.com/2026/11/battle-of-lal-2444bc.html": "2026-11-20T18:57:45Z",
     "https://lesfigsdesyl.blogspot.com/2026/11/du-mont-suribachi-aux-coteaux-de-la.html": "2026-11-20T18:57:45Z",
     "https://wargameswithtoysoldier1685-1985.blogspot.com/2026/11/italy-1943-i-havent-foggiast-montys.html": "2026-11-20T18:57:45Z",
-    "https://wachtmeisterspatrol.com/2026/10/28/impudent-mortal-brick-walls-for-toys-for-tots/": "2026-11-21T13:30:10Z"
+    "https://wachtmeisterspatrol.com/2026/10/28/impudent-mortal-brick-walls-for-toys-for-tots/": "2026-11-21T13:30:10Z",
+    "https://www.jemimafawr.co.uk/2026/11/01/the-battle-of-wittenberg-2nd-october-1760-the-game/": "2026-11-21T13:30:10Z"
   }
 }
