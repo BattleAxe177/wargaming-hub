@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T22:59:17+00:00",
+  "updated": "2026-12-08T11:00:04+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -200,6 +200,22 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "https://warlord-community.warlordgames.com/wargaming-with-the-professionals",
+      "url": "https://warlord-community.warlordgames.com/wargaming-with-the-professionals",
+      "title": "Wargaming With the Professionals!",
+      "source": "warlord-community",
+      "summary": "A hobby journal entry from Warlord Games Community. Filed under World of Warlord, Bolt Action.",
+      "date": "2026-12-08T11:00:00+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://warlord-community.warlordgames.com/wp-content/uploads/2024/07/Bolt-Action-Third-Edition-Cover.png",
+      "featured": false,
+      "discovered": "2026-12-08T11:00:04+00:00"
+    },
     {
       "id": "https://bloodybigbattles.blogspot.com/2026/12/peninsular-war-battlemats.html",
       "url": "https://bloodybigbattles.blogspot.com/2026/12/peninsular-war-battlemats.html",
