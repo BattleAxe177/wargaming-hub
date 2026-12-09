@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T23:37:36+00:00",
+  "updated": "2026-12-09T11:39:06+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -200,6 +200,40 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "https://palousewargamingjournal.blogspot.com/2026/12/battle-of-orongis-with-peter.html",
+      "url": "https://palousewargamingjournal.blogspot.com/2026/12/battle-of-orongis-with-peter.html",
+      "title": "Battle of Orongis with Peter",
+      "source": "palouse",
+      "summary": "A tabletop game report covering Ancients from Palouse Wargaming Journal. Filed under 28mm Ancients, Basic Impetvs 2.0, Battle Report.",
+      "date": "2026-12-09T08:00:00+00:00",
+      "periods": [
+        "Ancients"
+      ],
+      "type": "Battle report",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi9dZBi69F1xZlaPYzoa6KyGj5QeCym8SZDv3ZSJznh45HDna7U1TxgiIh9Jfk6PTHG5yIWhKXniiDQy7IOmMpADHdvt7fpA4T6CyTJ_7ogjUd5yhyphenhyphenldMYHUUr_mF7RnumpVX73_nna-SOMNAdxvd3cXTcuFHrrVDwdTuZ80QL6UEPHsQ-fPgtr9_DmiQd0/s72-w400-h300-c/image.png",
+      "featured": false,
+      "discovered": "2026-12-09T11:39:06+00:00"
+    },
+    {
+      "id": "https://gridbasedwargaming.blogspot.com/2026/12/anglo-zulu-war-buildings-grasses-and.html",
+      "url": "https://gridbasedwargaming.blogspot.com/2026/12/anglo-zulu-war-buildings-grasses-and.html",
+      "title": "Anglo-Zulu War buildings, grasses, and messing around with rules",
+      "source": "grid",
+      "summary": "A hobby bench update covering 19th Century from Grid Based Wargaming. Filed under Anglo-Zulu War, Designing Wargames, One-Hour Wargaming. Topics include fast play.",
+      "date": "2026-12-09T01:21:41.828000+00:00",
+      "periods": [
+        "19th Century"
+      ],
+      "type": "Painting & modeling",
+      "interests": [
+        "Fast play"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuO_iNflDkl2-kyejkf_h0PYOaD1mJ1Qa_1T_RiPz5VvLAZj1vFpremK8g1QqYYhBCvEtl3K4OdlL4drb6_Bu4Gp-IilLZsakUQy7WJn1_yHorBDRGY10Cqj4jrLz_tFQWGO_BcWxhkSmBpXD1fdfPWzn6BjRrmmhnyWClukqNlRRjidUH18RMM2TRj_up/w400-h300/IMG_4036.jpeg",
+      "featured": false,
+      "discovered": "2026-12-09T11:39:06+00:00"
+    },
     {
       "id": "https://bloodybigbattles.blogspot.com/2026/12/shaikan-not-stirred-hicks-pasha-in-sudan.html",
       "url": "https://bloodybigbattles.blogspot.com/2026/12/shaikan-not-stirred-hicks-pasha-in-sudan.html",
