@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T03:17:28+00:00",
+  "updated": "2026-12-10T18:30:40+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -198,8 +198,44 @@
       "kind": "Independent blog"
     }
   ],
-  "failures": [],
+  "failures": [
+    "battlegames"
+  ],
   "items": [
+    {
+      "id": "https://sgtsteiner.blogspot.com/2026/12/combat-commander-couple-of-bulge.html",
+      "url": "https://sgtsteiner.blogspot.com/2026/12/combat-commander-couple-of-bulge.html",
+      "title": "Combat Commander - couple of Bulge scenarios played solo",
+      "source": "sgtsteiner",
+      "summary": "A tabletop game report covering World War II from Sgt Steiner's Wargaming Blog. Filed under Board Wargame, CC Europe, Solo. Topics include scenario design.",
+      "date": "2026-12-10T16:50:23.686000+00:00",
+      "periods": [
+        "World War II"
+      ],
+      "type": "Battle report",
+      "interests": [
+        "Scenario design"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKJ-ENAoGZ79r8yOMurE3fBnOuL1wCWHqL9F4aBraxrWRhtGakMZIHHQrYBVPDY42njMyZymjoStY1MaE4aK95ngRNOvIyGgs8d38hTonYXfN1Atk63CzadhSC8b1iXCav3SyooMGXFcSh0qA-U207qdAZQ2NCR8lPpCg_ifSt80cMshNKMPHf/w640-h480/CombatComdrWallpaperRBMNr2,large.2x.1535097175.jpg",
+      "featured": false,
+      "discovered": "2026-12-10T18:30:40+00:00"
+    },
+    {
+      "id": "https://wargamingmiscellany.blogspot.com/2026/12/three-more-british-ironclads-in-11200th.html",
+      "url": "https://wargamingmiscellany.blogspot.com/2026/12/three-more-british-ironclads-in-11200th.html",
+      "title": "Three more British ironclads in 1/1200th-scale",
+      "source": "misc",
+      "summary": "A hobby news update from Wargaming Miscellany. Filed under Late 19th Century, Naval Wargames, Warships.",
+      "date": "2026-12-10T09:09:00+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby news",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjw45aGUAbiQ8iSnUDrvI6EdtoebgQMXqCbc0Yd2JMIUY-2Mfb0-viNyLPBMDoQ8cCt2u6TTKAZ4hkoYwavT2w0Cob7Uv-vdba-yLAA-7FljkMcE-tVq5tgADy8n7lICUoYlaCK2dex3TJypAaO3CiMKkTAS1z9U4DG5h3sSaVOCJ9yZGW6TsHA-dRwYps/s400/HMS%20Inflexible1.jpeg",
+      "featured": false,
+      "discovered": "2026-12-10T18:30:40+00:00"
+    },
     {
       "id": "https://palousewargamingjournal.blogspot.com/2026/12/battle-of-orongis-with-peter.html",
       "url": "https://palousewargamingjournal.blogspot.com/2026/12/battle-of-orongis-with-peter.html",
