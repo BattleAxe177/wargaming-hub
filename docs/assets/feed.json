@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:30:40+00:00",
+  "updated": "2026-12-11T10:57:16+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -198,10 +198,25 @@
       "kind": "Independent blog"
     }
   ],
-  "failures": [
-    "battlegames"
-  ],
+  "failures": [],
   "items": [
+    {
+      "id": "https://lecoqfou.blogspot.com/2026/12/forgotten-no-more.html",
+      "url": "https://lecoqfou.blogspot.com/2026/12/forgotten-no-more.html",
+      "title": "Forgotten No More...",
+      "source": "lecoqfou",
+      "summary": "A hobby bench update covering World War II and Modern from Le Coq Fou.",
+      "date": "2026-12-10T19:30:12.485000+00:00",
+      "periods": [
+        "World War II",
+        "Modern"
+      ],
+      "type": "Painting & modeling",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4l3mNoNA2hgRzJSc2_X-ILh22q_LKIUiXAx8gcfVm_NdMJWkPWyLBp9qKIrAaSN7LoOcduM2t2z0Hdw837ygUmZjy9CKow_p-R1IkrpN9YbOSLQeMy4WUX_H0dWs6Vfy1qZ30tTIvNJ9vQUwAbfQYVknt8FFZIPOZpzVcrnKV9W3vbq2osICyY4-EKU1Y/s320/1000091298.jpg",
+      "featured": false,
+      "discovered": "2026-12-11T10:57:16+00:00"
+    },
     {
       "id": "https://sgtsteiner.blogspot.com/2026/12/combat-commander-couple-of-bulge.html",
       "url": "https://sgtsteiner.blogspot.com/2026/12/combat-commander-couple-of-bulge.html",
