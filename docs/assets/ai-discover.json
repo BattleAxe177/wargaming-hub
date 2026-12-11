@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-08T13:16:45Z",
+  "updated": "2026-12-11T14:44:09Z",
   "items": [
+    {
+      "url": "https://brigademodels.co.uk/mws/blog/2026/12/05/society-meeting-29-11-2026/",
+      "title": "Society Meeting 29/11/2026",
+      "source": "Maidstone Wargames Society",
+      "date": "2026-12-05",
+      "summary": "A Maidstone club report pairs a 3mm Ancients game using rules written by a club member with another outing in an Operation Martlet mini-campaign using Chain of Command.",
+      "periods": [
+        "Ancients",
+        "World War II"
+      ],
+      "type": "Battle report",
+      "interests": [
+        "Small scale",
+        "Club gaming",
+        "Campaigns"
+      ],
+      "discoveredAt": "2026-12-11T14:44:09Z"
+    },
     {
       "url": "https://bmhga.com/2026/11/12/gaming-alliance-st-louis-november-game-day-west-command-con-lite-sicily-double-blind/",
       "title": "Gaming Alliance – St. Louis November Game Day West Command Con Lite Sicily Double Blind",
@@ -651,27 +669,6 @@
         "Small tables"
       ],
       "discoveredAt": "2026-11-21T13:30:10Z"
-    },
-    {
-      "title": "October 2026 Report",
-      "source": "Westbury Wargamers",
-      "sourceUrl": "https://westburywargamers.com/",
-      "url": "https://westburywargamers.com/2026/11/01/october-2026-report/",
-      "date": "2026-11-01",
-      "summary": "An unusually varied club diary covers Modern Spearhead, a Carlist Wars crossroads battle, linked Viking raids, samurai and Elchingen. Especially useful is the example of branching skirmish scenarios where the first raid's outcome determines the follow-up.",
-      "periods": [
-        "Modern",
-        "19th Century",
-        "Medieval",
-        "Napoleonic"
-      ],
-      "type": "Hobby journal",
-      "interests": [
-        "Linked scenarios",
-        "Modern Spearhead",
-        "Campaign ideas"
-      ],
-      "discoveredAt": "2026-11-21T13:30:10Z"
     }
   ],
   "discoveryHistory": {
@@ -721,6 +718,7 @@
     "https://lesfigsdesyl.blogspot.com/2026/11/du-mont-suribachi-aux-coteaux-de-la.html": "2026-11-20T18:57:45Z",
     "https://wargameswithtoysoldier1685-1985.blogspot.com/2026/11/italy-1943-i-havent-foggiast-montys.html": "2026-11-20T18:57:45Z",
     "https://wachtmeisterspatrol.com/2026/10/28/impudent-mortal-brick-walls-for-toys-for-tots/": "2026-11-21T13:30:10Z",
-    "https://www.jemimafawr.co.uk/2026/11/01/the-battle-of-wittenberg-2nd-october-1760-the-game/": "2026-11-21T13:30:10Z"
+    "https://www.jemimafawr.co.uk/2026/11/01/the-battle-of-wittenberg-2nd-october-1760-the-game/": "2026-11-21T13:30:10Z",
+    "https://westburywargamers.com/2026/11/01/october-2026-report/": "2026-11-21T13:30:10Z"
   }
 }
