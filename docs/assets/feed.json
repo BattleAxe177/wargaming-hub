@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T05:57:09+00:00",
+  "updated": "2026-12-12T22:26:07+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -198,11 +198,110 @@
       "kind": "Independent blog"
     }
   ],
-  "failures": [
-    "sonicsledgehammer",
-    "marksgameroom"
-  ],
+  "failures": [],
   "items": [
+    {
+      "id": "https://flintlockandtomahawk.blogspot.com/2026/12/drums-along-mohawk-1939-brutal-reality.html",
+      "url": "https://flintlockandtomahawk.blogspot.com/2026/12/drums-along-mohawk-1939-brutal-reality.html",
+      "title": "Drums Along the Mohawk (1939): The Brutal Reality of Henry Fonda's Forgotten Civil War.",
+      "source": "flintlock",
+      "summary": "A hobby journal entry covering 18th Century from Flintlock & Tomahawk. Filed under American Revolution, period movies.",
+      "date": "2026-12-12T20:04:44.980000+00:00",
+      "periods": [
+        "18th Century"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://img.youtube.com/vi/qx6p_3QTmxU/default.jpg",
+      "featured": false,
+      "discovered": "2026-12-12T22:26:07+00:00"
+    },
+    {
+      "id": "https://flintlockandtomahawk.blogspot.com/2026/12/the-haudenosaunee-and-american.html",
+      "url": "https://flintlockandtomahawk.blogspot.com/2026/12/the-haudenosaunee-and-american.html",
+      "title": "The Haudenosaunee and the American Revolution: A Conversation with Rick Hill",
+      "source": "flintlock",
+      "summary": "A hobby journal entry covering 18th Century from Flintlock & Tomahawk. Filed under first nations.",
+      "date": "2026-12-12T18:37:44.772000+00:00",
+      "periods": [
+        "18th Century"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://img.youtube.com/vi/RYbBLLAlii8/default.jpg",
+      "featured": false,
+      "discovered": "2026-12-12T22:26:07+00:00"
+    },
+    {
+      "id": "https://altefritz.blogspot.com/2026/12/more-leuthen-pictures.html",
+      "url": "https://altefritz.blogspot.com/2026/12/more-leuthen-pictures.html",
+      "title": "More Leuthen Pictures",
+      "source": "fritz",
+      "summary": "A tabletop game report from Der Alte Fritz Journal.",
+      "date": "2026-12-12T18:19:04.807000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Battle report",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_MhOJdX_dPN4kOAy1XcsdNEueCc_UJyqENJGfy8I9LZBYQUQ9zDKGpiKMvrmch7DrnVynBKvKEtZeNmOopG1h2-CobiXOe-VpPPkMIdhuRqt_2EsgeyAIiOHQbO7LVdq-ojrQFsJh7kP18C0-X4Ean-NtyqYoCheNGyZj2Rs6muOSPs4dCSwY78AYjGg/w400-h217/IMG_5529.jpeg",
+      "featured": false,
+      "discovered": "2026-12-12T22:26:07+00:00"
+    },
+    {
+      "id": "https://flintlockandtomahawk.blogspot.com/2026/12/artist-unknown-homme-iroquois-late-18th.html",
+      "url": "https://flintlockandtomahawk.blogspot.com/2026/12/artist-unknown-homme-iroquois-late-18th.html",
+      "title": "Artist unknown, Homme Iroquois, late 18th century, Musée National des Beaux-Arts du Québec.",
+      "source": "flintlock",
+      "summary": "A hobby journal entry from Flintlock & Tomahawk. Filed under first nations.",
+      "date": "2026-12-12T15:25:14.661000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVV-qX3EDBbhHkYJhgf72BxZBKCjwzQQaC1ggWsiXaWexT_CzUVuK1cugHz-zDkKbhLbfJ07iwx_ZF_bNTn3Cc4JQh34zV_MYHkVzCjXh74njkhABsAT6mw9TJtXDs3SebBZgn_SXW5Nf8aeGIWKghd2PTktIqWSZtFtOLqQoob_i5lhkQwkMJjdOrcp8x/s320/iroq.jpg",
+      "featured": false,
+      "discovered": "2026-12-12T22:26:07+00:00"
+    },
+    {
+      "id": "https://dusttears.blogspot.com/2026/12/starship-troopers-arachnids.html",
+      "url": "https://dusttears.blogspot.com/2026/12/starship-troopers-arachnids.html",
+      "title": "Starship Troopers - Arachnids.",
+      "source": "dusttears",
+      "summary": "A hobby bench update from Dust, Tears & Dice. Filed under 3D Prints, 6mm, Sci-fi. Topics include small scale.",
+      "date": "2026-12-12T10:43:21.916000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Painting & modeling",
+      "interests": [
+        "Small scale"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgx0yv9hftZazMbvpkrnF6v0G_ZVfcMtG69y9wDO05Y2R6gCk1l6Zep7gqtOLCyPYIpvtMLb68ZbTEsKZXO0sNhCPxBCVsI_FZLXyB0JNDfKQ6TPssH7Q1nfaRdJ_4tG9D8kODlPbK3GkEn-IWxyf1zNfvhmQ4JmlQIyI2Y8tF3DAMg8TWymFJt0kWHsQ/w400-h300/IMG_6536.jpeg",
+      "featured": false,
+      "discovered": "2026-12-12T22:26:07+00:00"
+    },
+    {
+      "id": "https://wargamingmiscellany.blogspot.com/2026/12/the-fifth-portable-wargame-compendium_01636393810.html",
+      "url": "https://wargamingmiscellany.blogspot.com/2026/12/the-fifth-portable-wargame-compendium_01636393810.html",
+      "title": "The Fifth Portable Wargame Compendium ... is now on sale!",
+      "source": "misc",
+      "summary": "A hobby news update covering Medieval and Napoleonic from Wargaming Miscellany. Filed under Portable Wargame Compendium. Topics include small tables, scenario design.",
+      "date": "2026-12-12T09:45:00+00:00",
+      "periods": [
+        "Medieval",
+        "Napoleonic"
+      ],
+      "type": "Hobby news",
+      "interests": [
+        "Small tables",
+        "Scenario design"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg50Baqkghtxz94KMgHzZ79OGqOLQ25rURAQh_nx2WXyNuDt8b2yRj5aaShfL_z8Uz1PMcxUmZ8bRFtETNbgaJkQKkEcjtnqHSK0flmljNE2uSdZgkgGDxtXGVeRiuCnC9SHM48x2NfjwWt8CuR0SDRZ4TsY9B3ll_l8Tmh5d_CPmLby-w27vNK_n5gJBQ/s400/5thPWCompendium.jpg",
+      "featured": false,
+      "discovered": "2026-12-12T22:26:07+00:00"
+    },
     {
       "id": "https://www.youtube.com/watch?v=Zo_lrBwRRt0",
       "url": "https://www.youtube.com/watch?v=Zo_lrBwRRt0",
