@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T22:26:07+00:00",
+  "updated": "2026-12-13T13:34:57+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -200,6 +200,42 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "https://wargamingmiscellany.blogspot.com/2026/12/new-youtube-video-portable-napoleonic.html",
+      "url": "https://wargamingmiscellany.blogspot.com/2026/12/new-youtube-video-portable-napoleonic.html",
+      "title": "New YouTube video: The Portable Napoleonic Wargame: Division rules in action: The Battle of Helmstedt",
+      "source": "misc",
+      "summary": "A tabletop game report covering Napoleonic from Wargaming Miscellany. Filed under Battle Report, Napoleonic Wars, The Portable Wargame. Topics include small tables.",
+      "date": "2026-12-13T09:00:00+00:00",
+      "periods": [
+        "Napoleonic"
+      ],
+      "type": "Battle report",
+      "interests": [
+        "Small tables"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1WX8RU5DfC6-1q3ZM53LhgWusr7wDN3rJp_mtwaOhlQ7agIp004wcHCHU-DNxb1OqoxCm2IEg7zDJAoXvFW8rpg4J3JH6kXWe5OCgB9G0TMzwwv7EUXQlfAUlmKefoaZqAt3bHcXQHwUQ-6rcT1u9fQTrppIGpSTreOSXxs1XmXXGL6vji7BLuCERU2c/s400/PNWDivisionThumbnail.jpg",
+      "featured": false,
+      "discovered": "2026-12-13T13:34:57+00:00"
+    },
+    {
+      "id": "https://palousewargamingjournal.blogspot.com/2026/12/downsizing.html",
+      "url": "https://palousewargamingjournal.blogspot.com/2026/12/downsizing.html",
+      "title": "Downsizing",
+      "source": "palouse",
+      "summary": "A hobby bench update covering Ancients from Palouse Wargaming Journal. Filed under 6mm Ancients, Baccus. Topics include small scale.",
+      "date": "2026-12-12T23:24:22.677000+00:00",
+      "periods": [
+        "Ancients"
+      ],
+      "type": "Painting & modeling",
+      "interests": [
+        "Small scale"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjb8Vr87V275j1WVwirzq_l6rIvFsrrUaPB7CjkAGfqe7ZUCIef6UininURChb9G4qLYQkdnnIP7Wb8JW2ZhGMLalOK4xk1zSA5soZyfOdWdfgTGKQMpJpLEsazinpcFuRHJxYncM7ypZ6h0jhrvMmJvaJVbK89oJx0Lg5gtQiwW4hyphenhyphenExLMaGBtycrTFHF/s72-w400-h300-c/image.png",
+      "featured": false,
+      "discovered": "2026-12-13T13:34:57+00:00"
+    },
     {
       "id": "https://flintlockandtomahawk.blogspot.com/2026/12/drums-along-mohawk-1939-brutal-reality.html",
       "url": "https://flintlockandtomahawk.blogspot.com/2026/12/drums-along-mohawk-1939-brutal-reality.html",
