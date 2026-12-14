@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T13:34:57+00:00",
+  "updated": "2026-12-14T05:43:40+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -198,8 +198,50 @@
       "kind": "Independent blog"
     }
   ],
-  "failures": [],
+  "failures": [
+    "littlewarstv",
+    "sonicsledgehammer",
+    "marksgameroom",
+    "pendraken-shop"
+  ],
   "items": [
+    {
+      "id": "https://lecoqfou.blogspot.com/2026/12/6mm-vs-6mm.html",
+      "url": "https://lecoqfou.blogspot.com/2026/12/6mm-vs-6mm.html",
+      "title": "6mm vs 6mm",
+      "source": "lecoqfou",
+      "summary": "A hobby journal entry covering Renaissance from Le Coq Fou. Filed under 6mm, Musings. Topics include small scale, italian wars.",
+      "date": "2026-12-14T03:48:23.178000+00:00",
+      "periods": [
+        "Renaissance"
+      ],
+      "type": "Hobby journal",
+      "interests": [
+        "Small scale",
+        "Italian Wars"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOerxkYrDc6rmSlb20HY6T0C74EvWtW_1kW5ZatoQe1qgbnjVKlh0LAVmmvY7I9q759D-6uRCSOK2afR2s7uRGPML9gyRRz8ssaZq3AuXEZjPD6mf5nRtu_ni0WvzX7FVp_Kphp0PftT_9aUik1BmdrMrJEczuf99u1uZxvpjlwSIAbcxYe4a9M1cVHNvw/s320/1000091609.jpg",
+      "featured": false,
+      "discovered": "2026-12-14T05:43:40+00:00"
+    },
+    {
+      "id": "https://elenderilsblog.blogspot.com/2026/12/its-quiet-carstairs-too-damn-quiet.html",
+      "url": "https://elenderilsblog.blogspot.com/2026/12/its-quiet-carstairs-too-damn-quiet.html",
+      "title": "It's quiet Carstairs, too damn quiet!",
+      "source": "smallperfect",
+      "summary": "A hobby bench update covering Napoleonic from Small but Perfectly Formed. Filed under Real Life. Topics include small scale.",
+      "date": "2026-12-13T17:52:56.659000+00:00",
+      "periods": [
+        "Napoleonic"
+      ],
+      "type": "Painting & modeling",
+      "interests": [
+        "Small scale"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_NB330CwphKKfWUxLplSVQmGzUg0BrdCwPdDVS5CafhdFRTdGzmVNppDMsPt3vmo7p2k8hyphenhyphenODg-Wty9AjFEOr8QCp9Pb1BwPsn_Gc4fEuRum1v-YnxE84cGLsmPFPgQ41gzQoVymO1dNlv6vw3ZgVdgjyUA2Zl-_XRJhrqqlRbLumTlXqJ6jQU97eRbM/w414-h378/image.png",
+      "featured": false,
+      "discovered": "2026-12-14T05:43:40+00:00"
+    },
     {
       "id": "https://wargamingmiscellany.blogspot.com/2026/12/new-youtube-video-portable-napoleonic.html",
       "url": "https://wargamingmiscellany.blogspot.com/2026/12/new-youtube-video-portable-napoleonic.html",
