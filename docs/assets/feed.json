@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T02:04:38+00:00",
+  "updated": "2026-12-15T23:24:12+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -201,6 +201,72 @@
   "failures": [],
   "items": [
     {
+      "id": "https://palousewargamingjournal.blogspot.com/2026/12/battle-of-orongis-rematch.html",
+      "url": "https://palousewargamingjournal.blogspot.com/2026/12/battle-of-orongis-rematch.html",
+      "title": "Battle of Orongis - Rematch",
+      "source": "palouse",
+      "summary": "A tabletop game report covering Ancients from Palouse Wargaming Journal. Filed under 28mm Ancients, Basic Impetvs 2.0, Battle Report.",
+      "date": "2026-12-15T17:25:16.693000+00:00",
+      "periods": [
+        "Ancients"
+      ],
+      "type": "Battle report",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEji4ySlBi0XgKvMl7cU8nz60gucg-ccDa3ogsj9dfqT65cKPI_C8LMbVbH5XPCEmfindDaBMBHyNI_wdnoohYKdKqj3kcSzu2vAmYCoE419VQrsduYFWyGfyiDWeGniqtxrMRdi3BKRM8OcrmdjfvFdbCzte-q1jRmkI6B3iNX46QCz2c2zRaX_10XB5Gyg/s72-w400-h300-c/image.png",
+      "featured": false,
+      "discovered": "2026-12-15T23:24:12+00:00"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=8TzJ1zfsS-k",
+      "url": "https://www.youtube.com/watch?v=8TzJ1zfsS-k",
+      "title": "Does This Monument Ruin Waterloo Battlefield?",
+      "source": "littlewarstv",
+      "summary": "A tabletop wargaming video covering Napoleonic from Little Wars TV. Topics include normandy.",
+      "date": "2026-12-15T16:00:29+00:00",
+      "periods": [
+        "Napoleonic"
+      ],
+      "type": "Hobby journal",
+      "interests": [
+        "Normandy"
+      ],
+      "image": "https://i1.ytimg.com/vi/8TzJ1zfsS-k/hqdefault.jpg",
+      "featured": false,
+      "discovered": "2026-12-15T23:24:12+00:00"
+    },
+    {
+      "id": "https://wargamingmiscellany.blogspot.com/2026/12/hms-inflexible.html",
+      "url": "https://wargamingmiscellany.blogspot.com/2026/12/hms-inflexible.html",
+      "title": "HMS Inflexible",
+      "source": "misc",
+      "summary": "A hobby journal entry from Wargaming Miscellany. Filed under Late 19th Century, Warships.",
+      "date": "2026-12-15T10:27:00+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6w-2q3rHu19lDQe-vAi4DLBKjJAsru70sGzl7_GgGDHxvawCxtJQdPg9MRRB2O6wNKWyndt2mcstz63Y7psQ0HxJ8svE2Zjw_0tMz2pXnAQPknEqvs0sS0cFor6zKwbTiz7NeEVYSfDxPhNkpIOlp6d7aTMGVokk60qReA7cxx_9nh_QmGGx8fnt9RFE/s400/HMSInflexible2.jpg",
+      "featured": false,
+      "discovered": "2026-12-15T23:24:12+00:00"
+    },
+    {
+      "id": "https://grymauch.blogspot.com/2026/12/matapan-naval-battle-for-greece-march_02062186507.html",
+      "url": "https://grymauch.blogspot.com/2026/12/matapan-naval-battle-for-greece-march_02062186507.html",
+      "title": "Matapan: The Naval Battle for Greece. March 1941. Part 5 & Conclusion",
+      "source": "grymauch",
+      "summary": "A tabletop game report covering World War II from Grymauch's Solo Wargaming. Filed under WW2, WW2 Naval, WW2 Naval Matapan.",
+      "date": "2026-12-15T10:05:27.393000+00:00",
+      "periods": [
+        "World War II"
+      ],
+      "type": "Battle report",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUrOUDev-VDsFZgYMIgtW83vgtYBhtXaGuoYV_rDl06cgSHjk14uf1GQRD73hDKB5vYCNWXfzPZLievvzLEqyGsJyM3-UIeutFMppgfE9MfPtrvRJnPWbosf6gr8FmQC4bxEQV2H9IcBOO16LDXJXuVhGsYgFxGT95NET21SVNz72bmNerAHjcsVniQUQm/w640-h564/Active%20Battle%20Map%20Turn%2011.jpg",
+      "featured": false,
+      "discovered": "2026-12-15T23:24:12+00:00"
+    },
+    {
       "id": "https://elenderilsblog.blogspot.com/2026/12/comment-section-being-populated-by-ai.html",
       "url": "https://elenderilsblog.blogspot.com/2026/12/comment-section-being-populated-by-ai.html",
       "title": "Comment section being populated by AI?",
@@ -266,6 +332,22 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOerxkYrDc6rmSlb20HY6T0C74EvWtW_1kW5ZatoQe1qgbnjVKlh0LAVmmvY7I9q759D-6uRCSOK2afR2s7uRGPML9gyRRz8ssaZq3AuXEZjPD6mf5nRtu_ni0WvzX7FVp_Kphp0PftT_9aUik1BmdrMrJEczuf99u1uZxvpjlwSIAbcxYe4a9M1cVHNvw/s320/1000091609.jpg",
       "featured": false,
       "discovered": "2026-12-14T05:43:40+00:00"
+    },
+    {
+      "id": "https://battlegames.co.uk/cavalry-charge",
+      "url": "https://battlegames.co.uk/cavalry-charge",
+      "title": "Cavalry Charge",
+      "source": "battlegames",
+      "summary": "A hobby journal entry from Battlegames. Filed under Patreon.",
+      "date": "2026-12-13T21:59:22+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "",
+      "featured": false,
+      "discovered": "2026-12-15T23:24:12+00:00"
     },
     {
       "id": "https://elenderilsblog.blogspot.com/2026/12/its-quiet-carstairs-too-damn-quiet.html",
@@ -440,18 +522,35 @@
       "discovered": "2026-12-12T05:57:09+00:00"
     },
     {
+      "id": "https://battlegames.co.uk/roleplay-skirmish-wargames",
+      "url": "https://battlegames.co.uk/roleplay-skirmish-wargames",
+      "title": "Roleplay & Skirmish Wargames",
+      "source": "battlegames",
+      "summary": "A hobby journal entry from Battlegames. Filed under Patreon.",
+      "date": "2026-12-10T22:34:34+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "",
+      "featured": false,
+      "discovered": "2026-12-15T23:24:12+00:00"
+    },
+    {
       "id": "https://lecoqfou.blogspot.com/2026/12/forgotten-no-more.html",
       "url": "https://lecoqfou.blogspot.com/2026/12/forgotten-no-more.html",
       "title": "Forgotten No More...",
       "source": "lecoqfou",
-      "summary": "A hobby bench update covering World War II and Modern from Le Coq Fou.",
+      "summary": "A hobby bench update covering World War II from Le Coq Fou. Filed under 10mm, Company Commander, Post-WW2. Topics include small scale.",
       "date": "2026-12-10T19:30:12.485000+00:00",
       "periods": [
-        "World War II",
-        "Modern"
+        "World War II"
       ],
       "type": "Painting & modeling",
-      "interests": [],
+      "interests": [
+        "Small scale"
+      ],
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4l3mNoNA2hgRzJSc2_X-ILh22q_LKIUiXAx8gcfVm_NdMJWkPWyLBp9qKIrAaSN7LoOcduM2t2z0Hdw837ygUmZjy9CKow_p-R1IkrpN9YbOSLQeMy4WUX_H0dWs6Vfy1qZ30tTIvNJ9vQUwAbfQYVknt8FFZIPOZpzVcrnKV9W3vbq2osICyY4-EKU1Y/s320/1000091298.jpg",
       "featured": false,
       "discovered": "2026-12-11T10:57:16+00:00"
@@ -1154,7 +1253,7 @@
       "url": "https://lecoqfou.blogspot.com/2026/11/cyber-monday-impulse-shopping.html",
       "title": "Cyber Monday impulse shopping",
       "source": "lecoqfou",
-      "summary": "A hobby bench update covering Modern from Le Coq Fou. Topics include small scale.",
+      "summary": "A hobby bench update covering Modern from Le Coq Fou. Filed under 10mm, Musings. Topics include small scale.",
       "date": "2026-11-30T23:12:18.478000+00:00",
       "periods": [
         "Modern"
