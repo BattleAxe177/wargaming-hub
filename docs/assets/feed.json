@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T05:43:40+00:00",
+  "updated": "2026-12-15T02:04:38+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -198,13 +198,56 @@
       "kind": "Independent blog"
     }
   ],
-  "failures": [
-    "littlewarstv",
-    "sonicsledgehammer",
-    "marksgameroom",
-    "pendraken-shop"
-  ],
+  "failures": [],
   "items": [
+    {
+      "id": "https://elenderilsblog.blogspot.com/2026/12/comment-section-being-populated-by-ai.html",
+      "url": "https://elenderilsblog.blogspot.com/2026/12/comment-section-being-populated-by-ai.html",
+      "title": "Comment section being populated by AI?",
+      "source": "smallperfect",
+      "summary": "A hobby journal entry from Small but Perfectly Formed.",
+      "date": "2026-12-14T21:11:56.968000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "",
+      "featured": false,
+      "discovered": "2026-12-15T02:04:38+00:00"
+    },
+    {
+      "id": "https://wargaming4grownups.blogspot.com/2026/12/normal-service-will-be-resumed-as-soon.html",
+      "url": "https://wargaming4grownups.blogspot.com/2026/12/normal-service-will-be-resumed-as-soon.html",
+      "title": "Normal Service Will Be Resumed As Soon As Possible",
+      "source": "grownups",
+      "summary": "A hobby journal entry from Wargaming for Grown Ups.",
+      "date": "2026-12-14T10:51:39.079000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlSPTe3zY7wDM2rOM47AV-kzBbov5trwMEUK67nKPcY5Tsn2xSomA4wz9d2ftbrJ6Q76BLo-iYCk54PC9GhkWigx-JzHMAVW0sYW1kxNdWaD0F4f8S4O1W4pn6AcqbIEL5GSB4Adsf7SGJzmt1k0beWY1Uwei9Rj1Dtv1Xn2kEgh-2fN1Vgo52YJPWfJSw/w640-h288/20261213_090010.jpg",
+      "featured": false,
+      "discovered": "2026-12-15T02:04:38+00:00"
+    },
+    {
+      "id": "https://wargamingmiscellany.blogspot.com/2026/12/paddy-griffiths-sprawling-wargames.html",
+      "url": "https://wargamingmiscellany.blogspot.com/2026/12/paddy-griffiths-sprawling-wargames.html",
+      "title": "Paddy Griffith's Sprawling Wargames: Multiplayer Wargaming",
+      "source": "misc",
+      "summary": "A hobby journal entry covering World War II from Wargaming Miscellany. Filed under Book Review, Wargame Design.",
+      "date": "2026-12-14T09:10:00+00:00",
+      "periods": [
+        "World War II"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZoPwrsuTJIa-Lc3PHMi3tgDi4Qrcn4QsKfPjmtgHnBHPRAlIvDlbD2AxzpNXBVn51biDyqaOm0WsESfgDFF1YzXyQDmxwu7lM2VuRV3PL2lL9Xgx06qDz0NwTOI7CRDSBUJuwmn7V_93uLLdUuzbJelvFYTwl7Ei3jR9TdoirhNTCM3pNktpPIvOlhyphenhyphenE/s400/Book13-12-26-01.jpg",
+      "featured": false,
+      "discovered": "2026-12-15T02:04:38+00:00"
+    },
     {
       "id": "https://lecoqfou.blogspot.com/2026/12/6mm-vs-6mm.html",
       "url": "https://lecoqfou.blogspot.com/2026/12/6mm-vs-6mm.html",
