@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T23:24:12+00:00",
+  "updated": "2026-12-16T11:48:04+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -198,8 +198,46 @@
       "kind": "Independent blog"
     }
   ],
-  "failures": [],
+  "failures": [
+    "battlegames"
+  ],
   "items": [
+    {
+      "id": "https://wargaming4grownups.blogspot.com/2026/12/its-stomping-time.html",
+      "url": "https://wargaming4grownups.blogspot.com/2026/12/its-stomping-time.html",
+      "title": "It's stomping time!",
+      "source": "grownups",
+      "summary": "A tabletop game report from Wargaming for Grown Ups. Filed under NQSR.",
+      "date": "2026-12-16T09:55:09.627000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Battle report",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-kSXAZOv5wqiNud6htA-gACijpE-5KQ1zJcm9SUvJR8yJa2cDH_oyyQC0fw2MGB2TBfmcJO8ZRY4dZLBy5fOMRLpMWjrTpcsbPMqOCbflvp-eNvVYOSRIBvdLsXeqTHw1wG9z4IDo7jJFyvSPlillh_GNlXK0mVp3a4nZ1eg0oClEYiIbgFTfDHVu1bLz/w640-h288/20261215_194941.jpg",
+      "featured": false,
+      "discovered": "2026-12-16T11:48:04+00:00"
+    },
+    {
+      "id": "https://lecoqfou.blogspot.com/2026/12/korean-war-gaming-chinese-assault-squads.html",
+      "url": "https://lecoqfou.blogspot.com/2026/12/korean-war-gaming-chinese-assault-squads.html",
+      "title": "Korean War-Gaming: Chinese Assault Squads",
+      "source": "lecoqfou",
+      "summary": "A post on tabletop scenarios or rules covering World War II and Modern from Le Coq Fou. Filed under 10mm, Company Commander, Musings. Topics include small scale, scenario design.",
+      "date": "2026-12-16T03:45:59.715000+00:00",
+      "periods": [
+        "World War II",
+        "Modern"
+      ],
+      "type": "Scenario & rules",
+      "interests": [
+        "Small scale",
+        "Scenario design"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEja4XDP3qxvYTrHXvlmbzh_TasxVCbPls3aCx-WjGLgGy5IcBBqnhIG6MouxZFiklxT-wOSzcP7WXDAEyZ6DFse3iobtf2jJNk6QEWl045clpgEZo-YOaQYRYRJFismIWiSb6cSAbJknQk_CsAlQ6v2KXmwQ1L5FKVg_bqZccCoxLuyj53ykbDF81XlSlwv/s320/chinese-operations-soldiers-winter-uniforms-battlefield.webp",
+      "featured": false,
+      "discovered": "2026-12-16T11:48:04+00:00"
+    },
     {
       "id": "https://palousewargamingjournal.blogspot.com/2026/12/battle-of-orongis-rematch.html",
       "url": "https://palousewargamingjournal.blogspot.com/2026/12/battle-of-orongis-rematch.html",
