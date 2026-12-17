@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:12:07+00:00",
+  "updated": "2026-12-17T01:48:53+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -200,6 +200,22 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "https://altefritz.blogspot.com/2026/12/a-little-ai-dissent-wouldnt-do-us-any.html",
+      "url": "https://altefritz.blogspot.com/2026/12/a-little-ai-dissent-wouldnt-do-us-any.html",
+      "title": "A Little AI Dissent Wouldn't Do Us Any Harm",
+      "source": "fritz",
+      "summary": "A hobby journal entry from Der Alte Fritz Journal.",
+      "date": "2026-12-16T21:28:30.979000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://lh3.googleusercontent.com/-xouPKxVNx74/ayLzo_bc5QI/AAAAAAAAc0A/e0sO95qnhB0xIZRDb57n-ts4IzLgi6GeACNcBGAsYHQ/w400-h223/IMG_5516.jpeg",
+      "featured": false,
+      "discovered": "2026-12-17T01:48:53+00:00"
+    },
     {
       "id": "https://flintlockandtomahawk.blogspot.com/2026/12/the-crossing-2000.html",
       "url": "https://flintlockandtomahawk.blogspot.com/2026/12/the-crossing-2000.html",
