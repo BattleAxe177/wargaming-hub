@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:34:41+00:00",
+  "updated": "2026-12-18T12:57:44+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -198,10 +198,40 @@
       "kind": "Independent blog"
     }
   ],
-  "failures": [
-    "battlegames"
-  ],
+  "failures": [],
   "items": [
+    {
+      "id": "https://bloodybigbattles.blogspot.com/2026/12/fiasco-is-italian-word-adwa-1896.html",
+      "url": "https://bloodybigbattles.blogspot.com/2026/12/fiasco-is-italian-word-adwa-1896.html",
+      "title": "Fiasco is an Italian word: Adwa (1896)",
+      "source": "bloodybig",
+      "summary": "A hobby journal entry covering 19th Century from Bloody Big BATTLES!. Filed under 1896, BBB, Bloody Big Battles.",
+      "date": "2026-12-18T10:10:51.198000+00:00",
+      "periods": [
+        "19th Century"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVp3dI3CTesBMbaU2SiKOUHjYwszdcUEbtMWc6LeEzsGEAZV_iftBDkE2MiDSbOuAuyf502zz_uXNAEyhhrLWpTeyzMTrieWkGk_2M5te9QsYo7GQEytfoO3h_3zDmE6mrltp9F5Ix9mdQQhTGbPCSw9N7-pIT0H-LKvCIQtTvS4NCwGoz1GW55zeB/w548-h408/IMG_1835.JPG",
+      "featured": false,
+      "discovered": "2026-12-18T12:57:44+00:00"
+    },
+    {
+      "id": "https://palousewargamingjournal.blogspot.com/2026/12/suisse-gardes.html",
+      "url": "https://palousewargamingjournal.blogspot.com/2026/12/suisse-gardes.html",
+      "title": "Suisse Gardes Regiment",
+      "source": "palouse",
+      "summary": "A tabletop game report covering Ancients from Palouse Wargaming Journal. Filed under 28mm WSS, Ebor Miniatures.",
+      "date": "2026-12-18T09:08:22.569000+00:00",
+      "periods": [
+        "Ancients"
+      ],
+      "type": "Battle report",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjn5gITKW_OA_BTP1eOeTWssPdJB0-lScUBh8lH64tWLYOTuzeUZzVzLTRRRYAnwJDcUjnA-SR_V80Kdy3kNIbbrs-cQGbNV9qUCAy2Z-PXmeb9J17vJnfSOnbvrD9tGCGpUegzMQbVrsm7MDXnd32kHnWEfveB87btkiLWMAAPDOH9OhkSUweCXl9c1YxG/s72-w400-h254-c/image.png",
+      "featured": false,
+      "discovered": "2026-12-18T12:57:44+00:00"
+    },
     {
       "id": "https://lecoqfou.blogspot.com/2026/12/korean-war-progress-and-looking-ahead.html",
       "url": "https://lecoqfou.blogspot.com/2026/12/korean-war-progress-and-looking-ahead.html",
