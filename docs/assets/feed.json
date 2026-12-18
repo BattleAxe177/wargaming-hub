@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:13:24+00:00",
+  "updated": "2026-12-18T05:34:41+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -198,7 +198,9 @@
       "kind": "Independent blog"
     }
   ],
-  "failures": [],
+  "failures": [
+    "battlegames"
+  ],
   "items": [
     {
       "id": "https://lecoqfou.blogspot.com/2026/12/korean-war-progress-and-looking-ahead.html",
