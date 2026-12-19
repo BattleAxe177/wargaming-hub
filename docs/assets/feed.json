@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T09:23:23+00:00",
+  "updated": "2026-12-19T17:10:51+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -200,6 +200,38 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "http://wargameterrain.blogspot.com/2026/12/victrix-medieval-islamic-armoured.html",
+      "url": "http://wargameterrain.blogspot.com/2026/12/victrix-medieval-islamic-armoured.html",
+      "title": "Victrix: Medieval Islamic Armoured Infantry - Coming Soon",
+      "source": "terrainnews",
+      "summary": "A hobby journal entry covering Medieval from Wargame News and Terrain. Filed under Historical, Previews, Victrix.",
+      "date": "2026-12-19T11:36:20.125000+00:00",
+      "periods": [
+        "Medieval"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjL-CB3cjPmwvKyYu8Ur43-u66UbcXZsrl634MN6ItMREFbA8noy7HnDTN4JFmxU10aUrfnjh0t9Pk3jMauXVyN588r0fHpDb3Nk7Ik8MofpEcz-rO9-NkMEjStrAV0l-tLmXklXtuQQsYnokCZQ6-M_roc-ixed10DUZIa4rvYR8xlw3ExD0MQnQNhZWQ/s72-w640-h640-c/929854800_4677393255863918_2713613644600284164_n.jfif",
+      "featured": false,
+      "discovered": "2026-12-19T17:10:51+00:00"
+    },
+    {
+      "id": "https://wargamingmiscellany.blogspot.com/2026/12/hms-victoria.html",
+      "url": "https://wargamingmiscellany.blogspot.com/2026/12/hms-victoria.html",
+      "title": "HMS Victoria",
+      "source": "misc",
+      "summary": "A hobby journal entry from Wargaming Miscellany. Filed under Late 19th Century, Warships.",
+      "date": "2026-12-19T10:03:00+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxeKR3-Yl9RVUy0PhsJuOweIXV7VBzpsPOVBWtUFVrT-kGOWx8xiLN6cUehuukNGjmj3AJ5EXQRXPBp0nhX4H4hPfBD8nMpspb3yDhimqlwd51-EnZWTdRu-bLoaTEEY2khLFCGL4TAERz6vaICV1bYIdN_IBqvvojabr3WbG0OcWadoSqj2WsiG79BFQ/s400/HMS%20Victoria2.jpg",
+      "featured": false,
+      "discovered": "2026-12-19T17:10:51+00:00"
+    },
     {
       "id": "https://lecoqfou.blogspot.com/2026/12/yom-kippur-expansion.html",
       "url": "https://lecoqfou.blogspot.com/2026/12/yom-kippur-expansion.html",
