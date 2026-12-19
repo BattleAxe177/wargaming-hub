@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:49:43+00:00",
+  "updated": "2026-12-19T00:38:54+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -201,6 +201,59 @@
   "failures": [],
   "items": [
     {
+      "id": "https://lecoqfou.blogspot.com/2026/12/yom-kippur-expansion.html",
+      "url": "https://lecoqfou.blogspot.com/2026/12/yom-kippur-expansion.html",
+      "title": "Yom Kippur Expansion",
+      "source": "lecoqfou",
+      "summary": "A post on tabletop scenarios or rules from Le Coq Fou. Topics include scenario design.",
+      "date": "2026-12-18T21:14:03.606000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Scenario & rules",
+      "interests": [
+        "Scenario design"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRQBCXYV6E8MrlXAeRDYHQXz9WFOa-W-mFxiVvLsVzFIX_3pa57TBH0KbfKIZIVozWruicpsHwVWNrygxecVu0lgwiNDDi33DU9RpYqLX6TM7-1dZzfdkf07FKcehnrdssFY8QbQhlPqY1-diMycV4CvgPsSnllxpq5RSAlbdQBugYPazZTPJ4VbEPUs4U/s320/Egyptian_and_Israeli_Tanks_Destroyed_Near_the_Suez_Canal_During_Yom_Kippur_War,_1973.jpg",
+      "featured": false,
+      "discovered": "2026-12-19T00:38:54+00:00"
+    },
+    {
+      "id": "https://dusttears.blogspot.com/2026/12/starship-troopers-hopper-bugs.html",
+      "url": "https://dusttears.blogspot.com/2026/12/starship-troopers-hopper-bugs.html",
+      "title": "Starship Troopers - Hopper Bugs.",
+      "source": "dusttears",
+      "summary": "A hobby bench update from Dust, Tears & Dice. Filed under 3D Prints, 6mm, Sci-fi. Topics include small scale, scenario design.",
+      "date": "2026-12-18T20:32:49.939000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Painting & modeling",
+      "interests": [
+        "Small scale",
+        "Scenario design"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh882wvDRAN2R8PJC7g7zzsEviPqA0hGZP6fQSjEk7Dh0pRUEWDuQ0DCR8V2mtcq_PVIfGEhdPKp3hLSdrOp8VP89AZtJyMu-m0826-PD3ZO5zulWKd29EwNxUqingSB5Ctq5BCB6uksGSab3aAIhpeTxddKhsudp66mh_r5H_VIUrEm5BMzGZunccAWQ/w400-h300/IMG_6446.jpeg",
+      "featured": false,
+      "discovered": "2026-12-19T00:38:54+00:00"
+    },
+    {
+      "id": "https://wargamingmiscellany.blogspot.com/2026/12/i-dont-believe-it.html",
+      "url": "https://wargamingmiscellany.blogspot.com/2026/12/i-dont-believe-it.html",
+      "title": "I don’t believe it!",
+      "source": "misc",
+      "summary": "A hobby journal entry from Wargaming Miscellany. Filed under Million Hits!.",
+      "date": "2026-12-18T20:00:00+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "",
+      "featured": false,
+      "discovered": "2026-12-19T00:38:54+00:00"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=_XBW5XWZd9M",
       "url": "https://www.youtube.com/watch?v=_XBW5XWZd9M",
       "title": "Wargaming Waterloo in 20 Minutes",
@@ -399,6 +452,22 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEji4ySlBi0XgKvMl7cU8nz60gucg-ccDa3ogsj9dfqT65cKPI_C8LMbVbH5XPCEmfindDaBMBHyNI_wdnoohYKdKqj3kcSzu2vAmYCoE419VQrsduYFWyGfyiDWeGniqtxrMRdi3BKRM8OcrmdjfvFdbCzte-q1jRmkI6B3iNX46QCz2c2zRaX_10XB5Gyg/s72-w400-h300-c/image.png",
       "featured": false,
       "discovered": "2026-12-15T23:24:12+00:00"
+    },
+    {
+      "id": "https://battlegames.co.uk/ai",
+      "url": "https://battlegames.co.uk/ai",
+      "title": "AI",
+      "source": "battlegames",
+      "summary": "A hobby journal entry from Battlegames. Filed under Patreon.",
+      "date": "2026-12-15T17:24:18+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "",
+      "featured": false,
+      "discovered": "2026-12-19T00:38:54+00:00"
     },
     {
       "id": "https://www.youtube.com/watch?v=8TzJ1zfsS-k",
