@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:10:51+00:00",
+  "updated": "2026-12-19T21:27:29+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -200,6 +200,22 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "https://altefritz.blogspot.com/2026/12/mrs-fritz-is-on-mend.html",
+      "url": "https://altefritz.blogspot.com/2026/12/mrs-fritz-is-on-mend.html",
+      "title": "Mrs. Fritz is on the mend",
+      "source": "fritz",
+      "summary": "A hobby journal entry from Der Alte Fritz Journal.",
+      "date": "2026-12-19T19:51:40.770000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "",
+      "featured": false,
+      "discovered": "2026-12-19T21:27:29+00:00"
+    },
     {
       "id": "http://wargameterrain.blogspot.com/2026/12/victrix-medieval-islamic-armoured.html",
       "url": "http://wargameterrain.blogspot.com/2026/12/victrix-medieval-islamic-armoured.html",
