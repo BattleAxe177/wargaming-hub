@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:27:29+00:00",
+  "updated": "2026-12-20T05:15:40+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -198,8 +198,29 @@
       "kind": "Independent blog"
     }
   ],
-  "failures": [],
+  "failures": [
+    "battlegames"
+  ],
   "items": [
+    {
+      "id": "https://gridbasedwargaming.blogspot.com/2026/12/supplying-turners-mission-anglo-zulu.html",
+      "url": "https://gridbasedwargaming.blogspot.com/2026/12/supplying-turners-mission-anglo-zulu.html",
+      "title": "Supplying Turner's Mission - Anglo-Zulu Battle Report",
+      "source": "grid",
+      "summary": "A tabletop game report covering 19th Century from Grid Based Wargaming. Filed under Anglo-Zulu War, Battle Report, One-Hour Wargaming. Topics include scenario design, fast play.",
+      "date": "2026-12-20T01:27:47.171000+00:00",
+      "periods": [
+        "19th Century"
+      ],
+      "type": "Battle report",
+      "interests": [
+        "Scenario design",
+        "Fast play"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAZiI6pCq6Gj3eWPaKhk4qq2qAJptkPUwkSQ9jfXmkE84PKE22Rbik0virrJwWr5LwZ27sbxF-QfC3eYKlhf00HrM3AZ127wMf3i7EyWGvFha8-_bkfV0H6YoVEeBp1ufVp6v851UAw4wB9pz42PlcNl7lZNihVAl_TfJckpOd-0mbRR5i6gZHrQ-ZJeNA/w400-h268/IMG_4061.jpeg",
+      "featured": false,
+      "discovered": "2026-12-20T05:15:40+00:00"
+    },
     {
       "id": "https://altefritz.blogspot.com/2026/12/mrs-fritz-is-on-mend.html",
       "url": "https://altefritz.blogspot.com/2026/12/mrs-fritz-is-on-mend.html",
