@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:15:40+00:00",
+  "updated": "2026-12-20T12:33:55+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -198,10 +198,72 @@
       "kind": "Independent blog"
     }
   ],
-  "failures": [
-    "battlegames"
-  ],
+  "failures": [],
   "items": [
+    {
+      "id": "http://wargameterrain.blogspot.com/2026/12/victrix-new-carolingian-armoured.html",
+      "url": "http://wargameterrain.blogspot.com/2026/12/victrix-new-carolingian-armoured.html",
+      "title": "Victrix: New Carolingian Armoured Cavalry Release",
+      "source": "terrainnews",
+      "summary": "A hobby news update from Wargame News and Terrain. Filed under Historical, Victrix, Wargame news.",
+      "date": "2026-12-20T11:00:00+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby news",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifL7VxAOkDyRD35knKS1KN7hI5LlrKkAdW5DfaeyCnww3LJwJd88ek_NJIkOxO4yic_YYkwkhLo2HCKucLOKoGxRurTWImxpg-oRDNKB9JfoOl0wiri-IOdgY2KGAl6SaHuveH7wbZyM5ppwTJPHu8HIONJ5DZgnNr0zcj_PpvMPGO42yY0F7l0fPybgw/s72-w640-h480-c/unnamed%20(3).jpg",
+      "featured": false,
+      "discovered": "2026-12-20T12:33:55+00:00"
+    },
+    {
+      "id": "https://wargaming4grownups.blogspot.com/2026/12/from-pike-to-bayonet-published.html",
+      "url": "https://wargaming4grownups.blogspot.com/2026/12/from-pike-to-bayonet-published.html",
+      "title": "From Pike to Bayonet Published!",
+      "source": "grownups",
+      "summary": "A hobby journal entry from Wargaming for Grown Ups. Filed under From Pike to Bayonet.",
+      "date": "2026-12-20T10:21:34.248000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitR8xFWrL8WMDLL_tRBZhvw2Eq3bGfyggT1uNwD6B1QVirdXmfiabN2H4KHvPAI2ngkEcmvFrG_Ztgak132p5_-DtGozteNNWR1-rdjkPTedNOBnK6t26GTpQ3l8WEnOWZ3yNfamx5Xhvul3mJjvjMwvreFBf74ESh4DG_FdpYGl-iy7xZHIWC_1bUug_v/w496-h640/FP2B%20Front%20cover.jpg",
+      "featured": false,
+      "discovered": "2026-12-20T12:33:55+00:00"
+    },
+    {
+      "id": "https://wargamingmiscellany.blogspot.com/2026/12/new-youtube-video-light-fleet-aircraft.html",
+      "url": "https://wargamingmiscellany.blogspot.com/2026/12/new-youtube-video-light-fleet-aircraft.html",
+      "title": "New YouTube Video: The Light Fleet Aircraft Carrier",
+      "source": "misc",
+      "summary": "A hobby journal entry covering World War II from Wargaming Miscellany. Filed under Early 20th Century, Late 20th Century, Warships.",
+      "date": "2026-12-20T09:00:00+00:00",
+      "periods": [
+        "World War II"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieKaog87a1L-dgq66mYLsGnQcg-ldmHpzHIeWtxk3E2LXQ_Tqdi4rPuvm4U7aULj0Hj_wlDskVCmWgfSmp2tKOrXcddnoeJ1i9JG_9ORufP_1ZndR5B20r2Jf2F5S_j_H8Y8jWbsxB-kqfi9JYxtBemSHkTBpy6CKfY5zornSZy3TNvhp-oa1DkG2WKOU/s400/Light%20Fleet%20Aircraft%20Carriers.jpg",
+      "featured": false,
+      "discovered": "2026-12-20T12:33:55+00:00"
+    },
+    {
+      "id": "https://battlefieldswarriors.blogspot.com/2026/12/a-christmas-day-post-is-pending.html",
+      "url": "https://battlefieldswarriors.blogspot.com/2026/12/a-christmas-day-post-is-pending.html",
+      "title": "A Christmas Day Post is pending",
+      "source": "battlefields",
+      "summary": "A hobby journal entry from Battlefields & Warriors.",
+      "date": "2026-12-20T08:33:43.519000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6Oz-_XbCPJvzlH_AFfRE1UAII4O4jC-Ikt_nrLywO9u_hzNw6y3hLIBbYSAuAyJ78TVOlL73c8VtewW4a4oVZHiMxUlHJv5vblAyQV-M6eZkJFS5o-FR7M5kqNbH2-7zcwj8Mg9MOA_S0jW8JwQVrPORaONJ6J2SMUg_xYu7goO0y5u4L4vJzmCGPxpg/s320/IMG_0758.jpeg",
+      "featured": false,
+      "discovered": "2026-12-20T12:33:55+00:00"
+    },
     {
       "id": "https://gridbasedwargaming.blogspot.com/2026/12/supplying-turners-mission-anglo-zulu.html",
       "url": "https://gridbasedwargaming.blogspot.com/2026/12/supplying-turners-mission-anglo-zulu.html",
