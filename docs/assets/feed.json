@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T10:49:41+00:00",
+  "updated": "2026-12-21T21:09:03+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -201,6 +201,38 @@
   "failures": [],
   "items": [
     {
+      "id": "https://ajstable.blogspot.com/2026/12/7tv-rules-solo.html",
+      "url": "https://ajstable.blogspot.com/2026/12/7tv-rules-solo.html",
+      "title": "7TV rules - solo?",
+      "source": "aj",
+      "summary": "A hobby journal entry from AJ's Wargaming Table. Filed under 7TV, solo gaming.",
+      "date": "2026-12-21T20:41:38.001000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "",
+      "featured": false,
+      "discovered": "2026-12-21T21:09:03+00:00"
+    },
+    {
+      "id": "https://palousewargamingjournal.blogspot.com/2026/12/a-pair-of-french-guns.html",
+      "url": "https://palousewargamingjournal.blogspot.com/2026/12/a-pair-of-french-guns.html",
+      "title": "A Pair of French Guns and a Game",
+      "source": "palouse",
+      "summary": "A tabletop game report from Palouse Wargaming Journal. Filed under 28mm WSS, A Reign Cut Short, Battle Report.",
+      "date": "2026-12-21T13:30:21.224000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Battle report",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9jZXtWDXHzR9_Mr-eWFt_5X99X_14iTuGNL4CgooorLTBJgGEHbFBXFf5Xsu_MB5ZoLeHJPf0W7olNwB2d-wm4XWxRPm6OSxBcC6uCfKhtJzortfeu1AvsjAGqKaFQ4O-2F5DS1HqE6m8L_0HlF_4ZBkiOvQnJtKqb2bw-fL1qEZLNdSMjXbTmAZUbU64/s72-w400-h308-c/image.png",
+      "featured": false,
+      "discovered": "2026-12-21T10:49:41+00:00"
+    },
+    {
       "id": "https://wargamingmiscellany.blogspot.com/2026/12/taking-bit-of-break.html",
       "url": "https://wargamingmiscellany.blogspot.com/2026/12/taking-bit-of-break.html",
       "title": "Taking a bit of a break",
@@ -213,22 +245,6 @@
       "type": "Hobby journal",
       "interests": [],
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTwzm8vXAz6Hll5EaniW96fSby0vVHCo78luQcY0Tw27Va9ZMT05EHVKf8IyhYDZivky4PfsaBDOukCfV9dMPM3JU9cjbHaLhtYEBG1w7mU9vo1D5DIWgL_oiY0i_WgwFoxYB17czvW5sjhp9B2cRHrvi9NPs3q7kOP_X-NCkiEMbTsw-6pcSaIGB5-Mk/s400/TakingABreak.jpg",
-      "featured": false,
-      "discovered": "2026-12-21T10:49:41+00:00"
-    },
-    {
-      "id": "https://palousewargamingjournal.blogspot.com/2026/12/a-pair-of-french-guns.html",
-      "url": "https://palousewargamingjournal.blogspot.com/2026/12/a-pair-of-french-guns.html",
-      "title": "A Pair of French Guns and a Game",
-      "source": "palouse",
-      "summary": "A tabletop game report from Palouse Wargaming Journal. Filed under 28mm WSS, A Reign Cut Short, Battle Report.",
-      "date": "2026-12-21T08:00:00+00:00",
-      "periods": [
-        "Mixed & general"
-      ],
-      "type": "Battle report",
-      "interests": [],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9jZXtWDXHzR9_Mr-eWFt_5X99X_14iTuGNL4CgooorLTBJgGEHbFBXFf5Xsu_MB5ZoLeHJPf0W7olNwB2d-wm4XWxRPm6OSxBcC6uCfKhtJzortfeu1AvsjAGqKaFQ4O-2F5DS1HqE6m8L_0HlF_4ZBkiOvQnJtKqb2bw-fL1qEZLNdSMjXbTmAZUbU64/s72-w400-h308-c/image.png",
       "featured": false,
       "discovered": "2026-12-21T10:49:41+00:00"
     },
