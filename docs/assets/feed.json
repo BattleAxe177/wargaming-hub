@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:29:01+00:00",
+  "updated": "2026-12-21T10:49:41+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -200,6 +200,54 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "https://wargamingmiscellany.blogspot.com/2026/12/taking-bit-of-break.html",
+      "url": "https://wargamingmiscellany.blogspot.com/2026/12/taking-bit-of-break.html",
+      "title": "Taking a bit of a break",
+      "source": "misc",
+      "summary": "A hobby journal entry from Wargaming Miscellany. Filed under MIscellaneous musings.",
+      "date": "2026-12-21T09:57:00+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTwzm8vXAz6Hll5EaniW96fSby0vVHCo78luQcY0Tw27Va9ZMT05EHVKf8IyhYDZivky4PfsaBDOukCfV9dMPM3JU9cjbHaLhtYEBG1w7mU9vo1D5DIWgL_oiY0i_WgwFoxYB17czvW5sjhp9B2cRHrvi9NPs3q7kOP_X-NCkiEMbTsw-6pcSaIGB5-Mk/s400/TakingABreak.jpg",
+      "featured": false,
+      "discovered": "2026-12-21T10:49:41+00:00"
+    },
+    {
+      "id": "https://palousewargamingjournal.blogspot.com/2026/12/a-pair-of-french-guns.html",
+      "url": "https://palousewargamingjournal.blogspot.com/2026/12/a-pair-of-french-guns.html",
+      "title": "A Pair of French Guns and a Game",
+      "source": "palouse",
+      "summary": "A tabletop game report from Palouse Wargaming Journal. Filed under 28mm WSS, A Reign Cut Short, Battle Report.",
+      "date": "2026-12-21T08:00:00+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Battle report",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9jZXtWDXHzR9_Mr-eWFt_5X99X_14iTuGNL4CgooorLTBJgGEHbFBXFf5Xsu_MB5ZoLeHJPf0W7olNwB2d-wm4XWxRPm6OSxBcC6uCfKhtJzortfeu1AvsjAGqKaFQ4O-2F5DS1HqE6m8L_0HlF_4ZBkiOvQnJtKqb2bw-fL1qEZLNdSMjXbTmAZUbU64/s72-w400-h308-c/image.png",
+      "featured": false,
+      "discovered": "2026-12-21T10:49:41+00:00"
+    },
+    {
+      "id": "http://wargameterrain.blogspot.com/2026/12/ganesha-games-new-surviving-nam.html",
+      "url": "http://wargameterrain.blogspot.com/2026/12/ganesha-games-new-surviving-nam.html",
+      "title": "Ganesha Games: New Surviving 'Nam - An Infantryman's Year \"In Country\" VietNam Solo and Coop Wargaming Rules",
+      "source": "terrainnews",
+      "summary": "A hobby journal entry covering Modern from Wargame News and Terrain. Filed under Firestorm Games, Ganesha Games, Historical.",
+      "date": "2026-12-21T05:00:00+00:00",
+      "periods": [
+        "Modern"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDhlAIfCaCeeQZsf8IUsZq-qpe5oJgVFNDrch1eAl_UFeTtgb1pNy19KTVi8xHhz55UiVM6YbmXffiuuea6sgQBKKfGjytVwwY2H_kLbizfUHtqtuRCAU5WuDxODG3Eh8JXBvMtHidEQCt1c9Ux6UB_vgHgy13JpZlI2qUVmQBmjxKhzMzyryIVRLzDps/s72-w494-h640-c/574246.jpg",
+      "featured": false,
+      "discovered": "2026-12-21T10:49:41+00:00"
+    },
     {
       "id": "http://wargameterrain.blogspot.com/2026/12/element-games-warlord-games-historical.html",
       "url": "http://wargameterrain.blogspot.com/2026/12/element-games-warlord-games-historical.html",
