@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T10:26:35+00:00",
+  "updated": "2026-12-22T19:25:50+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -200,6 +200,56 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "https://warlord-community.warlordgames.com/in-the-navy-marcus-victory-at-sea-fleet",
+      "url": "https://warlord-community.warlordgames.com/in-the-navy-marcus-victory-at-sea-fleet",
+      "title": "In the Navy – Marcus’ Victory at Sea Fleet",
+      "source": "warlord-community",
+      "summary": "A hobby bench update from Warlord Games Community. Filed under Victory at Sea, Collecting, Painting.",
+      "date": "2026-12-22T17:05:18+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Painting & modeling",
+      "interests": [],
+      "image": "https://warlord-community.warlordgames.com/wp-content/uploads/2026/12/Victory-of-Seas-Royal-Navy-SOW-2-1024x682.jpg",
+      "featured": false,
+      "discovered": "2026-12-22T19:25:50+00:00"
+    },
+    {
+      "id": "https://hereticalgaming.blogspot.com/2026/12/2026122hobby-update.html",
+      "url": "https://hereticalgaming.blogspot.com/2026/12/2026122hobby-update.html",
+      "title": "2026122_Hobby Update",
+      "source": "heretical",
+      "summary": "A hobby bench update covering Napoleonic from Heretical Gaming. Filed under 28mm, 6mm, Baccus. Topics include small scale.",
+      "date": "2026-12-22T17:01:10.939000+00:00",
+      "periods": [
+        "Napoleonic"
+      ],
+      "type": "Painting & modeling",
+      "interests": [
+        "Small scale"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvEBVEyGZGnpPC01RxeL_Q1WdSYoQeDTKYCIwOxmtjciDZksnffVrgfh6tLGD9lq_DYMJvsO6WCWZ-DLUP93E3_hilwm4NW2BOVXeMksxzUESk85zg-vGwn2tBu7CgwwR8L1kpCrxIUm78MI0IE-7JLvggyjZPAB9Ditkuv_g_2QIoEMSKfgPj41R1dR4x/w400-h180/IMG_0480.jpg",
+      "featured": false,
+      "discovered": "2026-12-22T19:25:50+00:00"
+    },
+    {
+      "id": "https://warlord-community.warlordgames.com/jims-pike-shotte-journey-begins",
+      "url": "https://warlord-community.warlordgames.com/jims-pike-shotte-journey-begins",
+      "title": "Jim’s Pike & Shotte Journey Begins",
+      "source": "warlord-community",
+      "summary": "A hobby journal entry covering Renaissance from Warlord Games Community. Filed under Pike & Shotte, Collecting.",
+      "date": "2026-12-22T14:30:18+00:00",
+      "periods": [
+        "Renaissance"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://warlord-community.warlordgames.com/wp-content/uploads/2026/12/image-26.png",
+      "featured": false,
+      "discovered": "2026-12-22T19:25:50+00:00"
+    },
     {
       "id": "http://wargameterrain.blogspot.com/2026/12/bigredbat-to-strongest-lust-for-glory.html",
       "url": "http://wargameterrain.blogspot.com/2026/12/bigredbat-to-strongest-lust-for-glory.html",
