@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T10:22:04+00:00",
+  "updated": "2026-12-23T19:05:59+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -200,6 +200,60 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "https://altefritz.blogspot.com/2026/12/mrs-fritz-will-be-home-on-boxing-day.html",
+      "url": "https://altefritz.blogspot.com/2026/12/mrs-fritz-will-be-home-on-boxing-day.html",
+      "title": "Mrs Fritz Will Be Home on Boxing Day!!!!!",
+      "source": "fritz",
+      "summary": "A hobby journal entry from Der Alte Fritz Journal.",
+      "date": "2026-12-23T18:07:01.191000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEja8l4uogOqvIQMNZhQarVZot671wuR01kDL6sN065Cro8vn-NNqeXxvj02tUgLYQKY6vfqk-S26IBN0-y89pIqpvBQpP_GdpXpGfqXLRjGzkyEARv31NnXl3kAbJlWngNy6hrYMSMtbt7QZSOKNeRYyK0vxF0mZXsqC4QyadjTd27jaN9S6NVgPw8oCl8/w400-h300/IMG_6671.JPG",
+      "featured": false,
+      "discovered": "2026-12-23T19:05:59+00:00"
+    },
+    {
+      "id": "https://grymauch.blogspot.com/2026/12/review-of-2026.html",
+      "url": "https://grymauch.blogspot.com/2026/12/review-of-2026.html",
+      "title": "Review of 2026",
+      "source": "grymauch",
+      "summary": "A post on tabletop scenarios or rules covering Ancients and Medieval from Grymauch's Solo Wargaming. Filed under Annual Plans. Topics include scenario design.",
+      "date": "2026-12-23T16:11:10.156000+00:00",
+      "periods": [
+        "Ancients",
+        "Medieval",
+        "Renaissance",
+        "18th Century",
+        "Napoleonic"
+      ],
+      "type": "Scenario & rules",
+      "interests": [
+        "Scenario design"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEORExc_LfRBdU2KHdW3OiQQ6fwqQZ5mwZb41wPHJpNBN8jeA6JAv0XUk1CeMaKg6ewqKWGbVMjZLMbRHPPDwY72Mk7hW7j0PJ-jyMYzKYzcuOsswjVDWr0BBeofaEp5GkiZH8wgfSCG7VTjj8zNJhnEdl0HdXy3D2Omd9Y7B5cEJ-1nuWMIIip3gs6FGn/w640-h374/T12%20Overview%202.JPG",
+      "featured": false,
+      "discovered": "2026-12-23T19:05:59+00:00"
+    },
+    {
+      "id": "https://dusttears.blogspot.com/2026/12/zulu-dawn-battle-of-islandlwana.html",
+      "url": "https://dusttears.blogspot.com/2026/12/zulu-dawn-battle-of-islandlwana.html",
+      "title": "Zulu Dawn - The Battle of Islandlwana",
+      "source": "dusttears",
+      "summary": "A tabletop game report covering 19th Century from Dust, Tears & Dice. Filed under AAR's, Colonial Warfare, The Men Who Would be Kings.",
+      "date": "2026-12-23T14:27:20.041000+00:00",
+      "periods": [
+        "19th Century"
+      ],
+      "type": "Battle report",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiarP4O_QiR-YlYHkp2eHjUb5Ed6Ijso6gN8jIyF3pzwy4jd1zzdCNGYZEDFM-uo4S9gTSSUz0ARk52-h4B5Qu3honU85C-1565DwDLvddbnA91u4cl6HctH0weYX-VWfCb2u5UjGf1WB470Dj5OFQImBw_iEEuybdhHJwESteU03hsYB36UViYU1MBQA/w400-h300/IMG_6568.jpeg",
+      "featured": false,
+      "discovered": "2026-12-23T19:05:59+00:00"
+    },
     {
       "id": "https://lecoqfou.blogspot.com/2026/12/korean-war-american-infantry-company.html",
       "url": "https://lecoqfou.blogspot.com/2026/12/korean-war-american-infantry-company.html",
