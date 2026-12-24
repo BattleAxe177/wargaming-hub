@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:05:59+00:00",
+  "updated": "2026-12-24T01:32:49+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -200,6 +200,22 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "http://wargameterrain.blogspot.com/2026/12/multi-man-publishing-electronic-hasl.html",
+      "url": "http://wargameterrain.blogspot.com/2026/12/multi-man-publishing-electronic-hasl.html",
+      "title": "Multi-Man Publishing: Electronic HASL Rulebook For World War Two",
+      "source": "terrainnews",
+      "summary": "A post on tabletop scenarios or rules from Wargame News and Terrain. Filed under Historical, Multi-Man Publishing, Wargame news.",
+      "date": "2026-12-23T20:00:00+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Scenario & rules",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgX6mLTpg43HwB362CYSL32hx84JIXX870DQwXvaWX1ZKmqkxRQ1d7Em5xhEOfUbsnXnGT3GqAX-h3bzNRAeQbzHrMkxMxua4O9J-b5safZ6yd2J9_lE7c7TsKGIRX48ILKx8-U35V0Pgraf_RQslm-sfCOxRN__cLa23gimi8jOOcLEv6xhAeWmyGtcL4/s72-w456-h640-c/527186%20(1).webp",
+      "featured": false,
+      "discovered": "2026-12-24T01:32:49+00:00"
+    },
     {
       "id": "https://altefritz.blogspot.com/2026/12/mrs-fritz-will-be-home-on-boxing-day.html",
       "url": "https://altefritz.blogspot.com/2026/12/mrs-fritz-will-be-home-on-boxing-day.html",
