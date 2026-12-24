@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:37:29+00:00",
+  "updated": "2026-12-24T18:54:00+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -198,10 +198,24 @@
       "kind": "Independent blog"
     }
   ],
-  "failures": [
-    "battlegames"
-  ],
+  "failures": [],
   "items": [
+    {
+      "id": "https://palousewargamingjournal.blogspot.com/2026/12/merry-christmas-and-happy-holidays.html",
+      "url": "https://palousewargamingjournal.blogspot.com/2026/12/merry-christmas-and-happy-holidays.html",
+      "title": "Merry Christmas and Happy Holidays!",
+      "source": "palouse",
+      "summary": "A hobby journal entry from Palouse Wargaming Journal.",
+      "date": "2026-12-24T15:01:35.030000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhM4_FIE2sK9YUK1QKus46CZd8fFqoIgDiAgrlxTmJMdsFvQL9gRWBsiacykMJWW9FWpLbKWu7Rs9WxJHxiL92hkXi01EkrvAUYjF7QTomFUDd7u-DtMgTavxgECTelL90yiYDxVhW1CB5imm2PmetWWeVwfQ3F7NbSObwDETbaE2r6Z34A0_KQDkJiO5Fd/s72-w400-h300-c/image.png",
+      "featured": false,
+      "discovered": "2026-12-24T18:54:00+00:00"
+    },
     {
       "id": "https://altefritz.blogspot.com/2026/12/a-mini-christmas-sale-25-discount-at.html",
       "url": "https://altefritz.blogspot.com/2026/12/a-mini-christmas-sale-25-discount-at.html",
