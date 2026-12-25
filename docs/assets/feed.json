@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:25:37+00:00",
+  "updated": "2026-12-25T10:45:26+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -200,6 +200,87 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "https://ajstable.blogspot.com/2026/12/merry-christmas.html",
+      "url": "https://ajstable.blogspot.com/2026/12/merry-christmas.html",
+      "title": "Merry Christmas!",
+      "source": "aj",
+      "summary": "A hobby journal entry from AJ's Wargaming Table.",
+      "date": "2026-12-25T05:30:00+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0zBF1YHx0OsdYdB_EEK0Ap2IBaPJdOykLIyDCUV2SFhkvPhQ0_3hrSN_ASc_-a26nknNPFkSULzpf3bEec0jtJBcL3ofCW9HlYAExI98Iiyf6x_IpEOqBYrxbl2-EmXoVaZrSrnBjITvO-ofOX_3SSnW4ShPV2cxeqe8GCmwrOK6LFlvq6IZ51Lbd_fZi/w379-h379/Gingerbread%20house%20tornado.jpg",
+      "featured": false,
+      "discovered": "2026-12-25T10:45:26+00:00"
+    },
+    {
+      "id": "https://battlefieldswarriors.blogspot.com/2026/12/2026-year-in-review.html",
+      "url": "https://battlefieldswarriors.blogspot.com/2026/12/2026-year-in-review.html",
+      "title": "2026 The Year in review",
+      "source": "battlefields",
+      "summary": "A hobby news update from Battlefields & Warriors. Filed under Newsletters.",
+      "date": "2026-12-25T05:20:00+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby news",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_Rqzy-cc87ciZW95RUU3oq3LBcAChD0iIfDqgmqp9dtK3erfDFG0pgp0O9094gRda8y9kvB9YcKmxQd1kepbmfw8KDaVmCVD0dw2OAF2-SViMyZM6Vo6TxpglBY9HrPHaieY2hRyJm2qPu0mwBSDBI6IIzg1U8pQjxhbkijGkDq0Vb99IgAH8FomIOGk/s320/Screenshot%202026-12-13%20at%2023.02.02.jpeg",
+      "featured": false,
+      "discovered": "2026-12-25T10:45:26+00:00"
+    },
+    {
+      "id": "https://battlefieldswarriors.blogspot.com/2026/12/2026-blog-year-in-review.html",
+      "url": "https://battlefieldswarriors.blogspot.com/2026/12/2026-blog-year-in-review.html",
+      "title": "2026 a general overview of the year",
+      "source": "battlefields",
+      "summary": "A hobby news update from Battlefields & Warriors. Filed under Newsletters.",
+      "date": "2026-12-25T05:15:00+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby news",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWb4clS1eXoDbftRNZaeLyKxp9vBLUxoDFdeUgLr3-a1RDDJJUXhiygmm9GUE4ihPCt4dhGYpf5UP5CCkUv1VdsoMgVrTHPcnRlbdEX8vCs3OCmV8wCoStsIqFBn828Yl2hEA1OptFx5d1_xW_1FJMFLoNdlkZWO0WOIsRv3SxzTArUL0jOYbTsDnEQn0/w400-h335/Scales.jpeg",
+      "featured": false,
+      "discovered": "2026-12-25T10:45:26+00:00"
+    },
+    {
+      "id": "https://battlefieldswarriors.blogspot.com/2026/12/2026-year-review-of-boardgaming-on-blog.html",
+      "url": "https://battlefieldswarriors.blogspot.com/2026/12/2026-year-review-of-boardgaming-on-blog.html",
+      "title": "2026 Year review of boardgaming on the Blog",
+      "source": "battlefields",
+      "summary": "A hobby news update from Battlefields & Warriors. Filed under Newsletters.",
+      "date": "2026-12-25T05:10:00+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby news",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhdUBBMuz6Av8a1lYaKJ76S6fqOltkUAI0a0xqy5_KNWFtBe-SFbKo5I6FWo2C8LpJeGzMt5jX0OW9wTkck1awUAp_kV3ViY3EfOc5NYQMye19kCyjBoBwrqhONkOAX0eoLZ_cAKw3EvmkvCKXn1WdrPKSuu3c5mENZ_TwSzEk1OqyrMB-X7EBKoGSPeWE/s320/For%20BG.jpeg",
+      "featured": false,
+      "discovered": "2026-12-25T10:45:26+00:00"
+    },
+    {
+      "id": "https://battlefieldswarriors.blogspot.com/2026/12/2026-christmas-blog-review-of-figure.html",
+      "url": "https://battlefieldswarriors.blogspot.com/2026/12/2026-christmas-blog-review-of-figure.html",
+      "title": "2026 Christmas Blog Review of figure games",
+      "source": "battlefields",
+      "summary": "A hobby news update covering Medieval and Napoleonic from Battlefields & Warriors. Filed under Newsletters.",
+      "date": "2026-12-25T05:05:00+00:00",
+      "periods": [
+        "Medieval",
+        "Napoleonic"
+      ],
+      "type": "Hobby news",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhOWeqdM3FK4sZSpxJtG2ckbT-vpZTSCuvlBimFq2lPdulHECITGNbQmPIq1t8sWEtG2j413eH2tkQ3CWLeAx-qOqQHnbn1XthmcNdv1nFD6Ipk_d4aIMcABumFCE7Ordwm0n98Ntav1VB5OpS4tM8Z2iOdBctfiBjNPfRG8eozRd0zXjouhLvPCIgsMqQ/w400-h315/DSCF0991.jpeg",
+      "featured": false,
+      "discovered": "2026-12-25T10:45:26+00:00"
+    },
     {
       "id": "https://wargamingmiscellany.blogspot.com/2026/12/merry-christmas.html",
       "url": "https://wargamingmiscellany.blogspot.com/2026/12/merry-christmas.html",
