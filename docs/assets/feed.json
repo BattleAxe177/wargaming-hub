@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T18:54:00+00:00",
+  "updated": "2026-12-25T01:25:37+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -200,6 +200,38 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "https://wargamingmiscellany.blogspot.com/2026/12/merry-christmas.html",
+      "url": "https://wargamingmiscellany.blogspot.com/2026/12/merry-christmas.html",
+      "title": "Merry Christmas!",
+      "source": "misc",
+      "summary": "A hobby journal entry from Wargaming Miscellany. Filed under MIscellaneous musings.",
+      "date": "2026-12-25T00:01:00+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgH_TQTQc5hwRZz7BCwsQeabb0PhbN-YydoP-VFE3S5KMIwwlVOv2w02-CvpeITLRnASU7HImR-dw8A9ml4oKPELv3k8O7w07_iOo2NDr43muihGW1XUNNpTbwaeT6RmX6Gn2B96XApVro1erd6IzAzz3_VtmDRUtJPm3zkdVF56rapLdNJWPRyKbuSG0Q/s400/MerryChristmas2026.jpeg",
+      "featured": false,
+      "discovered": "2026-12-25T01:25:37+00:00"
+    },
+    {
+      "id": "https://warlord-community.warlordgames.com/with-the-flag-to-pretoria-boer-wars-coming-soon",
+      "url": "https://warlord-community.warlordgames.com/with-the-flag-to-pretoria-boer-wars-coming-soon",
+      "title": "With the Flag to Pretoria – Boer Wars Coming Soon!",
+      "source": "warlord-community",
+      "summary": "A hobby news update covering 19th Century from Warlord Games Community. Filed under Black Powder, Bolt Action, Upcoming Releases.",
+      "date": "2026-12-24T23:30:00+00:00",
+      "periods": [
+        "19th Century"
+      ],
+      "type": "Hobby news",
+      "interests": [],
+      "image": "https://warlord-community.warlordgames.com/wp-content/uploads/2026/12/image-33.png",
+      "featured": false,
+      "discovered": "2026-12-25T01:25:37+00:00"
+    },
     {
       "id": "https://palousewargamingjournal.blogspot.com/2026/12/merry-christmas-and-happy-holidays.html",
       "url": "https://palousewargamingjournal.blogspot.com/2026/12/merry-christmas-and-happy-holidays.html",
