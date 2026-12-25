@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:45:26+00:00",
+  "updated": "2026-12-25T18:48:37+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -201,6 +201,41 @@
   "failures": [],
   "items": [
     {
+      "id": "http://wargameterrain.blogspot.com/2026/12/battlefront-miniatures-volley-charge.html",
+      "url": "http://wargameterrain.blogspot.com/2026/12/battlefront-miniatures-volley-charge.html",
+      "title": "Battlefront Miniatures: Volley & Charge American Civil War Game Launching Spring 2027",
+      "source": "terrainnews",
+      "summary": "A hobby journal entry covering American Civil War from Wargame News and Terrain. Filed under Battlefront Miniatures, Historical, Previews.",
+      "date": "2026-12-25T17:35:34.791000+00:00",
+      "periods": [
+        "American Civil War"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiveUPmItms14tLzTYwbKWvMSVlqG4_dy-XXQY6xx0uKKbbiiRYH-ByQcjlzSEr1M6fMUJ-dkuKz190wC2-XUnyPZLxT8nHGPEiL6ztVwL3t_85iqS9Wc7MPOB4J4CyLWsklYqAcR2IeOCuomvxu9XgxGqsn_Sal0BZcJlH5Yz5T0tsOqWz37dCsvcUG18/s72-w640-h360-c/981190946_2688943904883086_8827535400797538032_n.jfif",
+      "featured": false,
+      "discovered": "2026-12-25T18:48:37+00:00"
+    },
+    {
+      "id": "https://lecoqfou.blogspot.com/2026/12/merry-christmas.html",
+      "url": "https://lecoqfou.blogspot.com/2026/12/merry-christmas.html",
+      "title": "Merry Christmas!",
+      "source": "lecoqfou",
+      "summary": "A hobby bench update from Le Coq Fou. Topics include small scale, scenario design.",
+      "date": "2026-12-25T16:18:32.024000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Painting & modeling",
+      "interests": [
+        "Small scale",
+        "Scenario design"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpnrR6asSBIg166OBgTClfYpb0LZARqregoHd2rt_Nt2-q1bIfocphrbyibFu9qSjc-ZsqfLdLyQDB9EiWVfQ3k3E2WqDWavKBtV9u9ZuS3r9xR9InurAELx2sC_8QLXxc3kgie78Zila-MR7Zc87U_f1AMXBEARLWuWOop0nYgLlKglnyT9l55pnPYrQ-/s320/1000092437.jpg",
+      "featured": false,
+      "discovered": "2026-12-25T18:48:37+00:00"
+    },
+    {
       "id": "https://ajstable.blogspot.com/2026/12/merry-christmas.html",
       "url": "https://ajstable.blogspot.com/2026/12/merry-christmas.html",
       "title": "Merry Christmas!",
@@ -312,6 +347,22 @@
       "image": "https://warlord-community.warlordgames.com/wp-content/uploads/2026/12/image-33.png",
       "featured": false,
       "discovered": "2026-12-25T01:25:37+00:00"
+    },
+    {
+      "id": "https://www.karwansaraypublishers.com/blogs/wss-blog/merry-christmas-advent-calender-finale-2026",
+      "url": "https://www.karwansaraypublishers.com/blogs/wss-blog/merry-christmas-advent-calender-finale-2026",
+      "title": "Merry Christmas! Advent Calender finale 2026.",
+      "source": "wss",
+      "summary": "A hobby bench update from Wargames, Soldiers & Strategy.",
+      "date": "2026-12-24T23:00:00+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Painting & modeling",
+      "interests": [],
+      "image": "https://cdn.shopify.com/s/files/1/0296/7067/0384/files/joe6_1000x.jpg?v=1798196343",
+      "featured": false,
+      "discovered": "2026-12-25T18:48:37+00:00"
     },
     {
       "id": "https://palousewargamingjournal.blogspot.com/2026/12/merry-christmas-and-happy-holidays.html",
@@ -519,6 +570,22 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzaoOxEo0G9ZNbOGhBWBGlxo3GnfHR36s0VG8ywEHxHCMbKVNd7PRWSzUKXrJ2NYXhJEtHJ01gkb7OhJQZeASl4tjbTLgON3D0tQp4q65pl4fyV7Fm7UVTN7VE6XY_Ku8JbKpuYKlO2kI-ockKUIa0o-PKhXUm2-MnndUKUjZxiOQyIAfD5AlCFKtoZl19/w453-h640/68983.webp",
       "featured": false,
       "discovered": "2026-12-22T10:26:35+00:00"
+    },
+    {
+      "id": "https://battlegames.co.uk/rehearsals-in-the-loftwaffe",
+      "url": "https://battlegames.co.uk/rehearsals-in-the-loftwaffe",
+      "title": "Rehearsals in the Loftwaffe",
+      "source": "battlegames",
+      "summary": "A hobby journal entry from Battlegames. Filed under Patreon.",
+      "date": "2026-12-21T23:07:13+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "",
+      "featured": false,
+      "discovered": "2026-12-25T18:48:37+00:00"
     },
     {
       "id": "https://ajstable.blogspot.com/2026/12/7tv-rules-solo.html",
