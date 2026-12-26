@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T18:48:37+00:00",
+  "updated": "2026-12-26T01:17:49+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -200,6 +200,22 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "http://wargameterrain.blogspot.com/2026/12/tactical-workshop-free-fix-bayonets.html",
+      "url": "http://wargameterrain.blogspot.com/2026/12/tactical-workshop-free-fix-bayonets.html",
+      "title": "Tactical Workshop: Free Fix Bayonets! Series Rules 3.0 For Napoleonic",
+      "source": "terrainnews",
+      "summary": "A hobby journal entry covering Napoleonic from Wargame News and Terrain. Filed under Historical, Tactical Workshop, Wargame news.",
+      "date": "2026-12-25T19:00:00+00:00",
+      "periods": [
+        "Napoleonic"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvTd2WwEYE8t_RhwmZll1cOhyQUoxP8WTepAvjR_BeyyFEwEeUAKu9mriemYuNeF3FxSdYlg-MTZiS2SkTrNktiXryzLq5-FIk1HEjlh53I7m3nqB24QdLvxOO_7i5ygTZugIBr7_BxjdyLU9oNX5N-lnSlgXYWtHYAW1alnf0SDGXszckCUbQcyQEFSo/s72-w492-h640-c/584269.webp",
+      "featured": false,
+      "discovered": "2026-12-26T01:17:49+00:00"
+    },
     {
       "id": "http://wargameterrain.blogspot.com/2026/12/battlefront-miniatures-volley-charge.html",
       "url": "http://wargameterrain.blogspot.com/2026/12/battlefront-miniatures-volley-charge.html",
