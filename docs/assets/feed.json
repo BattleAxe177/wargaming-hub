@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T05:57:17+00:00",
+  "updated": "2026-12-27T13:34:20+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -199,11 +199,73 @@
     }
   ],
   "failures": [
-    "littlewarstv",
-    "sonicsledgehammer",
-    "marksgameroom"
+    "battlegames"
   ],
   "items": [
+    {
+      "id": "https://flintlockandtomahawk.blogspot.com/2026/12/battle-of-trenton-250th-anniversary-in.html",
+      "url": "https://flintlockandtomahawk.blogspot.com/2026/12/battle-of-trenton-250th-anniversary-in.html",
+      "title": "Battle of Trenton 250th Anniversary in Trenton, NJ during 10 Crucial Days.",
+      "source": "flintlock",
+      "summary": "A hobby journal entry covering 18th Century from Flintlock & Tomahawk. Filed under American Revolution.",
+      "date": "2026-12-27T12:02:16.659000+00:00",
+      "periods": [
+        "18th Century"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://img.youtube.com/vi/9gC9sQk9azQ/default.jpg",
+      "featured": false,
+      "discovered": "2026-12-27T13:34:20+00:00"
+    },
+    {
+      "id": "https://wargamingmiscellany.blogspot.com/2026/12/new-youtube-video-new-youtube-video.html",
+      "url": "https://wargamingmiscellany.blogspot.com/2026/12/new-youtube-video-new-youtube-video.html",
+      "title": "New YouTube video: New YouTube video: The Portable Napoleonic Wargame: Corps rules in action: The Battle of Twee Heuvels",
+      "source": "misc",
+      "summary": "A hobby journal entry covering Napoleonic from Wargaming Miscellany.",
+      "date": "2026-12-27T09:00:00+00:00",
+      "periods": [
+        "Napoleonic"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgULM81D7wK-5xmCi_eA5CE6xnWwLqtzBDvkb2eW21BPdAwsqosqNEGzq-NBKiUrWXElPyAGE-WQgE_1JsJMx4PQj3LZDmFsxltGELgFypksFZyDy2ALXf9qUQv4EHqslpHtV-rgOrlxO3YEj20IYmQWWXYTR6l4fshqrsm1-fqgiXhsckGXiX5BOF8SGc/s400/PNWCorpsThumbnail.jpg",
+      "featured": false,
+      "discovered": "2026-12-27T13:34:20+00:00"
+    },
+    {
+      "id": "https://palousewargamingjournal.blogspot.com/2026/12/the-64000-question.html",
+      "url": "https://palousewargamingjournal.blogspot.com/2026/12/the-64000-question.html",
+      "title": "The 64,000 Question",
+      "source": "palouse",
+      "summary": "A hobby journal entry from Palouse Wargaming Journal. Filed under Blogging.",
+      "date": "2026-12-27T08:00:00+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpXfVr090hEM_59hm93247IEiqDRcA6jMXWdetNtXC1w1vO-w0vtWX69kSpFEXJ3QBE7rJv7Je1x35Kwat-ZfrNI9RikIglGEzuEdF73plBvDU0rQGszW1m8cMDa8J58raYEtlZHv4DoZbUw2e0ArkKPuAmD5WtCBQ3vXWxvyfyw9K_uwzgvCDHtJE9df3/s72-w400-h300-c/image.png",
+      "featured": false,
+      "discovered": "2026-12-27T13:34:20+00:00"
+    },
+    {
+      "id": "https://altefritz.blogspot.com/2026/12/the-conestoga-wagon-new-fife-and-drum.html",
+      "url": "https://altefritz.blogspot.com/2026/12/the-conestoga-wagon-new-fife-and-drum.html",
+      "title": "The Conestoga Wagon - New Fife and Drum Product (maybe?)",
+      "source": "fritz",
+      "summary": "A hobby bench update from Der Alte Fritz Journal.",
+      "date": "2026-12-27T07:54:02.948000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Painting & modeling",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhz-PDlL_vf185j52IKf5QJ1YZOWV6y4csII4kGwVlTwdqL0xf8Y-5nJruH15txraxs3Y-qZngzrdZQxWOyPxqU9iiiGIU6T-rHeg6dtRPBS8lLOPC68FmdSv7dNuLw8DsYBh2tLNgByqKb1x3vMkQb8QZOur6vxF4nWwAi69VRTAlYIPVBFZrjna1q2SE/w400-h300/photo.jpeg",
+      "featured": false,
+      "discovered": "2026-12-27T13:34:20+00:00"
+    },
     {
       "id": "https://lecoqfou.blogspot.com/2026/12/vendee-in-10mm.html",
       "url": "https://lecoqfou.blogspot.com/2026/12/vendee-in-10mm.html",
