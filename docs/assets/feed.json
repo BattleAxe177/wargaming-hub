@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T21:59:41+00:00",
+  "updated": "2026-12-27T05:57:17+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -198,8 +198,30 @@
       "kind": "Independent blog"
     }
   ],
-  "failures": [],
+  "failures": [
+    "littlewarstv",
+    "sonicsledgehammer",
+    "marksgameroom"
+  ],
   "items": [
+    {
+      "id": "https://lecoqfou.blogspot.com/2026/12/vendee-in-10mm.html",
+      "url": "https://lecoqfou.blogspot.com/2026/12/vendee-in-10mm.html",
+      "title": "Vendee in 10mm",
+      "source": "lecoqfou",
+      "summary": "A hobby bench update covering Renaissance from Le Coq Fou. Filed under 10mm, 18th Century, Maurice. Topics include small scale.",
+      "date": "2026-12-27T02:04:59.070000+00:00",
+      "periods": [
+        "Renaissance"
+      ],
+      "type": "Painting & modeling",
+      "interests": [
+        "Small scale"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjr28afTimjQwMnYZx-CZmW3Y2XxBbQj0ZSyv4tj8HscOAR8MhitQe7HJJ06zJQW1QHBVDAd_WgA2-w_kP0J0-TBKSG-PQk7EB2MG3C0DpLnUiKMkQ_V1qrutXaCCEh5f9SnGNCwoldJGZiUDojrhAZIYCNKm9pidiCamG4Kmcn2gpc2gR0LDsdKSWZ3uQa/s320/1000092552.jpg",
+      "featured": false,
+      "discovered": "2026-12-27T05:57:17+00:00"
+    },
     {
       "id": "http://wargameterrain.blogspot.com/2026/12/tactical-workshop-free-fix-bayonets.html",
       "url": "http://wargameterrain.blogspot.com/2026/12/tactical-workshop-free-fix-bayonets.html",
