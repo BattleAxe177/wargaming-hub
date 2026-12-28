@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T11:48:33+00:00",
+  "updated": "2026-12-28T22:38:43+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -198,8 +198,42 @@
       "kind": "Independent blog"
     }
   ],
-  "failures": [],
+  "failures": [
+    "battlegames"
+  ],
   "items": [
+    {
+      "id": "https://wargaming4grownups.blogspot.com/2026/12/twas-night-or-two-before-christmas.html",
+      "url": "https://wargaming4grownups.blogspot.com/2026/12/twas-night-or-two-before-christmas.html",
+      "title": "'Twas a night or two before Christmas",
+      "source": "grownups",
+      "summary": "A hobby journal entry covering Ancients from Wargaming for Grown Ups. Filed under Carolingians, DBA.",
+      "date": "2026-12-28T12:03:22.566000+00:00",
+      "periods": [
+        "Ancients"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiT_5L9F7AreGiggRO0SQckAdXYfiihH7pxV50mjfYXbxjAkgxdRjRA5EttvhyrisNNzjDjXhNJHc9n6Fzm2v-Kk8Bk0YsGEKN74P5FVnfB83uvBN4zdYxnuqWrtkN-PP8195lc7UaT5xCs0F8clxMdKh5iUceQJJ9pZnlbcXWqaXo1k-EWise2fu0ZoM-Z/w640-h360/20261222_202334.jpg",
+      "featured": false,
+      "discovered": "2026-12-28T22:38:43+00:00"
+    },
+    {
+      "id": "http://wargameterrain.blogspot.com/2026/12/mac-blood-sweat-iron-simple-american.html",
+      "url": "http://wargameterrain.blogspot.com/2026/12/mac-blood-sweat-iron-simple-american.html",
+      "title": "Mac: Blood Sweat & Iron - Simple American Civil War Ironclad River Actions Rule Set",
+      "source": "terrainnews",
+      "summary": "A hobby journal entry covering American Civil War from Wargame News and Terrain. Filed under Historical, Mac, Wargame news.",
+      "date": "2026-12-28T11:00:00+00:00",
+      "periods": [
+        "American Civil War"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhe8-MtQpDXeqFLn-mfCYXiJOWBj_TL5Jvo33MG19UNcbuWjunpDJP96jJPnFsBIPB6FvNTlNYiWD9Gg_AMXvscS8sjvmdBuAIqF47xcKt5hYhZTZmMtC-27lHwmodWKCjGeEv6GfHdsQsYi_fUMmV_ZsLU6vPoRN8gAbknYKipkhWZnI-TCpJnG3vYdho/s72-w446-h640-c/308545.webp",
+      "featured": false,
+      "discovered": "2026-12-28T22:38:43+00:00"
+    },
     {
       "id": "https://wargamingmiscellany.blogspot.com/2026/12/cordeguay-south-american-imagi-nation.html",
       "url": "https://wargamingmiscellany.blogspot.com/2026/12/cordeguay-south-american-imagi-nation.html",
@@ -228,7 +262,7 @@
       ],
       "type": "Painting & modeling",
       "interests": [],
-      "image": "https://cdn.shopify.com/s/files/1/0296/7067/0384/files/wss-podcast.jpg?v=1798375257",
+      "image": "https://cdn.shopify.com/s/files/1/0296/7067/0384/files/img_7753.jpg?v=1798375560",
       "featured": false,
       "discovered": "2026-12-28T11:48:33+00:00"
     },
