@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T22:38:43+00:00",
+  "updated": "2026-12-29T07:20:57+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -199,7 +199,9 @@
     }
   ],
   "failures": [
-    "battlegames"
+    "littlewarstv",
+    "sonicsledgehammer",
+    "marksgameroom"
   ],
   "items": [
     {
