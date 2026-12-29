@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:20:57+00:00",
+  "updated": "2026-12-29T17:23:06+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -199,11 +199,41 @@
     }
   ],
   "failures": [
-    "littlewarstv",
-    "sonicsledgehammer",
-    "marksgameroom"
+    "battlegames"
   ],
   "items": [
+    {
+      "id": "https://palousewargamingjournal.blogspot.com/2026/12/one-charge-from-victory.html",
+      "url": "https://palousewargamingjournal.blogspot.com/2026/12/one-charge-from-victory.html",
+      "title": "One Charge from Victory",
+      "source": "palouse",
+      "summary": "A tabletop game report covering Ancients from Palouse Wargaming Journal. Filed under 28mm Ancients, Basic Impetvs 2.0, Battle Report.",
+      "date": "2026-12-29T14:34:16.776000+00:00",
+      "periods": [
+        "Ancients"
+      ],
+      "type": "Battle report",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5VpXJS_a1s98WhU5eWXffl_txANFMIOFV2jnB2cOh_8MkeH7bFhc7t_ux3LstfzLdq9INn-os3hyphenhyphenXMPfo2Akw3n-pA_lO47GHyjDDsDAaOLLhQOU9TQZPygegAk13yAHj71Fm_tZh55OFnlTGXCQeOtGuYCgV_dRyZKr8ISFmfRWgkbiU-dRJpRWx7Fr6/s72-w400-h300-c/image.png",
+      "featured": false,
+      "discovered": "2026-12-29T17:23:06+00:00"
+    },
+    {
+      "id": "https://wargamingmiscellany.blogspot.com/2026/12/cordeguay-south-american-imagi-nation_02103274659.html",
+      "url": "https://wargamingmiscellany.blogspot.com/2026/12/cordeguay-south-american-imagi-nation_02103274659.html",
+      "title": "Cordeguay: A South American imagi-nation (Part 2: Gazetteer)",
+      "source": "misc",
+      "summary": "A hobby journal entry from Wargaming Miscellany. Filed under Imaginations, La Belle Époque.",
+      "date": "2026-12-29T09:44:00+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHhCmOfeoa78LN1z1v1sYC0Yci1wlSenftB422hePZn_YcS2QZOrYECEVwWouk3ifg54ggomUAfbgU_ySHM29pBuVB85OCdNZbX58GdHhCaL2N4fQN_rYOXJuZtEu4PYUuChv4dcxXLH9t269Xt6IWcwZTdR0e0UzaTRQL7c1xS1YfiPBcSAjDjGqgF0c/s400/FlagofCordeguay.JPG",
+      "featured": false,
+      "discovered": "2026-12-29T17:23:06+00:00"
+    },
     {
       "id": "https://wargaming4grownups.blogspot.com/2026/12/twas-night-or-two-before-christmas.html",
       "url": "https://wargaming4grownups.blogspot.com/2026/12/twas-night-or-two-before-christmas.html",
