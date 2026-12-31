@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:44:06+00:00",
+  "updated": "2026-12-31T06:43:38+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -198,8 +198,28 @@
       "kind": "Independent blog"
     }
   ],
-  "failures": [],
+  "failures": [
+    "littlewarstv",
+    "sonicsledgehammer",
+    "marksgameroom"
+  ],
   "items": [
+    {
+      "id": "https://altefritz.blogspot.com/2026/12/mrs-fritz-update-all-good.html",
+      "url": "https://altefritz.blogspot.com/2026/12/mrs-fritz-update-all-good.html",
+      "title": "Mrs Fritz Update: all good",
+      "source": "fritz",
+      "summary": "A hobby journal entry from Der Alte Fritz Journal.",
+      "date": "2026-12-31T05:55:04.238000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "",
+      "featured": false,
+      "discovered": "2026-12-31T06:43:38+00:00"
+    },
     {
       "id": "https://www.karwansaraypublishers.com/blogs/wss-blog/wss-podcast-117-a-new-dawn",
       "url": "https://www.karwansaraypublishers.com/blogs/wss-blog/wss-podcast-117-a-new-dawn",
@@ -349,6 +369,22 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHhCmOfeoa78LN1z1v1sYC0Yci1wlSenftB422hePZn_YcS2QZOrYECEVwWouk3ifg54ggomUAfbgU_ySHM29pBuVB85OCdNZbX58GdHhCaL2N4fQN_rYOXJuZtEu4PYUuChv4dcxXLH9t269Xt6IWcwZTdR0e0UzaTRQL7c1xS1YfiPBcSAjDjGqgF0c/s400/FlagofCordeguay.JPG",
       "featured": false,
       "discovered": "2026-12-29T17:23:06+00:00"
+    },
+    {
+      "id": "https://battlegames.co.uk/henfangs-v",
+      "url": "https://battlegames.co.uk/henfangs-v",
+      "title": "Henfangs V",
+      "source": "battlegames",
+      "summary": "A hobby journal entry from Battlegames. Filed under Patreon.",
+      "date": "2026-12-28T22:10:56+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "",
+      "featured": false,
+      "discovered": "2026-12-31T06:43:38+00:00"
     },
     {
       "id": "https://wargaming4grownups.blogspot.com/2026/12/twas-night-or-two-before-christmas.html",
@@ -727,6 +763,22 @@
       "image": "",
       "featured": false,
       "discovered": "2026-12-24T10:37:29+00:00"
+    },
+    {
+      "id": "https://battlegames.co.uk/wargaming-wonderland",
+      "url": "https://battlegames.co.uk/wargaming-wonderland",
+      "title": "Wargaming Wonderland",
+      "source": "battlegames",
+      "summary": "A hobby journal entry from Battlegames. Filed under Patreon.",
+      "date": "2026-12-23T20:11:39+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "",
+      "featured": false,
+      "discovered": "2026-12-31T06:43:38+00:00"
     },
     {
       "id": "http://wargameterrain.blogspot.com/2026/12/multi-man-publishing-electronic-hasl.html",
