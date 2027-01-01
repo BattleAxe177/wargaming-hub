@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:41:59+00:00",
+  "updated": "2027-01-01T07:10:31+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -198,8 +198,44 @@
       "kind": "Independent blog"
     }
   ],
-  "failures": [],
+  "failures": [
+    "littlewarstv",
+    "sonicsledgehammer",
+    "marksgameroom"
+  ],
   "items": [
+    {
+      "id": "https://ajstable.blogspot.com/2026/12/happy-new-year.html",
+      "url": "https://ajstable.blogspot.com/2026/12/happy-new-year.html",
+      "title": "Happy New Year!",
+      "source": "aj",
+      "summary": "A hobby journal entry from AJ's Wargaming Table.",
+      "date": "2027-01-01T05:30:00+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBegvqmBSEYI-cLMy4oR27yIPKQ3gWtjEcqBhtGlkXd7kSc1zey8M-UmtHfPyJo5kTpGOMAENNxk6IIwPlwMC00CGVxP4d8uo4jkFB_LVGWsiPZdnn7Gk3wl-ATdzQrL75rPjlZLbI4hcXBtq7DsTl-IrtKt7ahQLB3oToTIqzHsPNADfJWOBs0xoZd_ox/w630-h354/Happy%20New%20Year%202027.png",
+      "featured": false,
+      "discovered": "2027-01-01T07:10:31+00:00"
+    },
+    {
+      "id": "https://wargamingmiscellany.blogspot.com/2027/01/happy-new-year.html",
+      "url": "https://wargamingmiscellany.blogspot.com/2027/01/happy-new-year.html",
+      "title": "Happy New Year!",
+      "source": "misc",
+      "summary": "A hobby journal entry from Wargaming Miscellany. Filed under MIscellaneous musings.",
+      "date": "2027-01-01T00:01:00+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Hobby journal",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg37dNOfnrAjo308T1JygaKtx5fbypgTOK2TsgEwSbf01TvOPAwLS_CZUVOZpoIc84roPno0KcGEz8n03kzPp-YKyT0bRkmTBOr5-Y20S1VExeFCD-JkumNUPOzNgB9G9safDRMyHC_uHrEu6FIG-SqvQK08elhZKBnJXZ8hPDzAzqeP83IeLnhHhSmoAo/s400/Janus01-01-27.jpg",
+      "featured": false,
+      "discovered": "2027-01-01T07:10:31+00:00"
+    },
     {
       "id": "https://elenderilsblog.blogspot.com/2026/12/coming-to-end-of-2026.html",
       "url": "https://elenderilsblog.blogspot.com/2026/12/coming-to-end-of-2026.html",
