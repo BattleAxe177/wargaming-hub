@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T07:10:31+00:00",
+  "updated": "2027-01-01T17:34:16+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -198,12 +198,58 @@
       "kind": "Independent blog"
     }
   ],
-  "failures": [
-    "littlewarstv",
-    "sonicsledgehammer",
-    "marksgameroom"
-  ],
+  "failures": [],
   "items": [
+    {
+      "id": "https://hereticalgaming.blogspot.com/2027/01/review-of-2026.html",
+      "url": "https://hereticalgaming.blogspot.com/2027/01/review-of-2026.html",
+      "title": "Review of 2026",
+      "source": "heretical",
+      "summary": "A tabletop game report from Heretical Gaming. Filed under Yearly Review.",
+      "date": "2027-01-01T08:51:12.285000+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Battle report",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj618jacNOZ__NMsFrFIOV5bjl8s_8M7NKNwyy7jbW57q6Y2A7FoxF3EuNK5HbiGJUqhatC3gKH8HwdfnmGOsXHvIafkw6Xb-McjTncb0ncTu_2TGrngfAQehaNIjvwO-m-1ELdb7nAVKguY7aSjp6zT0_ATGB-naLGXOBIHjxa2s8a93YIfYIXXsLfdNN-/w301-h400/SPQR%20Cover.jpg",
+      "featured": false,
+      "discovered": "2027-01-01T17:34:16+00:00"
+    },
+    {
+      "id": "https://palousewargamingjournal.blogspot.com/2027/01/year-in-review-games-played.html",
+      "url": "https://palousewargamingjournal.blogspot.com/2027/01/year-in-review-games-played.html",
+      "title": "Year in Review: Games Played",
+      "source": "palouse",
+      "summary": "A tabletop game report from Palouse Wargaming Journal. Filed under Analytics, Year-End Review.",
+      "date": "2027-01-01T08:00:00+00:00",
+      "periods": [
+        "Mixed & general"
+      ],
+      "type": "Battle report",
+      "interests": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-OD7Nw45Z_K-bst7tJrVbS-sw-dOUBSHZYT56i_wNrwg_1MqzHOKLrIY7sD6LTPL3SY8hOEQIE2JkGPDtCIJOeyAmdtdfFDHtiHNSKxIn5uOqCxFVkdZY2LzT1nL43lLKsqlB40_tWoIclQLdxnudZBp3RO7Jeia_XvvxShCVxxgBtH0Y_CJjc8-EpGEw/s72-w400-h300-c/image.png",
+      "featured": false,
+      "discovered": "2027-01-01T17:34:16+00:00"
+    },
+    {
+      "id": "https://shaun-wargaming-minis.blogspot.com/2027/01/ancient-battle-reports-on-small-grids.html",
+      "url": "https://shaun-wargaming-minis.blogspot.com/2027/01/ancient-battle-reports-on-small-grids.html",
+      "title": "Ancient battle reports on small grids to playtest my own rules, part 3 (final)",
+      "source": "shaun",
+      "summary": "A tabletop game report covering Ancients from Shaun's Wargaming with Miniatures. Filed under ancient battlelines clash, battle report, rules. Topics include scenario design.",
+      "date": "2027-01-01T07:56:29.926000+00:00",
+      "periods": [
+        "Ancients"
+      ],
+      "type": "Battle report",
+      "interests": [
+        "Scenario design"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwfFbd5pR6uvXVGhryoktE0lgyNRL-tgIgvPRYiHTk4Q-w4ljGkB1WGYJjSUo62Ded21ngORma-2ekHXiqIcTVDz3HNu4G9-46TBhzGbz7UV8flBQiWXau0_DGDL8lTNpKRtRVbqICLFs0_nD9NaNdkfgyL1-ZDiJ7KFj79OuJN9718KiCNJipXWHTRG8F/w353-h400/g8%20setup.jpg",
+      "featured": false,
+      "discovered": "2027-01-01T17:34:16+00:00"
+    },
     {
       "id": "https://ajstable.blogspot.com/2026/12/happy-new-year.html",
       "url": "https://ajstable.blogspot.com/2026/12/happy-new-year.html",
