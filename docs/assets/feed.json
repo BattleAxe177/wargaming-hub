@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T06:41:43+00:00",
+  "updated": "2027-01-02T16:24:01+00:00",
   "sources": [
     {
       "id": "yarkshire",
@@ -198,11 +198,7 @@
       "kind": "Independent blog"
     }
   ],
-  "failures": [
-    "littlewarstv",
-    "sonicsledgehammer",
-    "marksgameroom"
-  ],
+  "failures": [],
   "items": [
     {
       "id": "https://dusttears.blogspot.com/2027/01/dispatches-from-front-xxxi-first-post.html",
